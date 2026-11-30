@@ -17,7 +17,7 @@ namespace Deepgram.Realtime
         public required global::Deepgram.Realtime.ThinkSettingsV1Provider Provider { get; set; }
 
         /// <summary>
-        /// Optional for non-Deepgram LLM providers. When present, must include url field and headers object
+        /// Omit for deepgram: a deepgram provider with an endpoint is rejected with INVALID_SETTINGS. Optional for open_ai, anthropic, google, groq, and nvidia, where Deepgram provides managed LLMs. Required for aws_bedrock. When present, must include url; headers is optional
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("endpoint")]
         public global::Deepgram.Realtime.ThinkSettingsV1Endpoint? Endpoint { get; set; }
@@ -52,7 +52,7 @@ namespace Deepgram.Realtime
         /// </summary>
         /// <param name="provider"></param>
         /// <param name="endpoint">
-        /// Optional for non-Deepgram LLM providers. When present, must include url field and headers object
+        /// Omit for deepgram: a deepgram provider with an endpoint is rejected with INVALID_SETTINGS. Optional for open_ai, anthropic, google, groq, and nvidia, where Deepgram provides managed LLMs. Required for aws_bedrock. When present, must include url; headers is optional
         /// </param>
         /// <param name="functions"></param>
         /// <param name="prompt"></param>

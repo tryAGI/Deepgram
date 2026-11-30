@@ -16,7 +16,7 @@ namespace Deepgram.Realtime
         public global::Deepgram.Realtime.AgentV1AgentV1UpdatePromptType Type { get; set; }
 
         /// <summary>
-        /// The new system prompt to be used by the agent
+        /// Text appended to the current system prompt
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("prompt")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -32,7 +32,7 @@ namespace Deepgram.Realtime
         /// Initializes a new instance of the <see cref="AgentV1AgentV1UpdatePrompt" /> class.
         /// </summary>
         /// <param name="prompt">
-        /// The new system prompt to be used by the agent
+        /// Text appended to the current system prompt
         /// </param>
         /// <param name="type">
         /// Message type identifier for prompt update request
