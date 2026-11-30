@@ -223,6 +223,18 @@ namespace Deepgram.Realtime
 
             typeof(global::Deepgram.Realtime.JsonConverters.GroqThinkProviderTypeNullableJsonConverter),
 
+            typeof(global::Deepgram.Realtime.JsonConverters.NvidiaThinkProviderVersionJsonConverter),
+
+            typeof(global::Deepgram.Realtime.JsonConverters.NvidiaThinkProviderVersionNullableJsonConverter),
+
+            typeof(global::Deepgram.Realtime.JsonConverters.NvidiaThinkProviderReasoningModeJsonConverter),
+
+            typeof(global::Deepgram.Realtime.JsonConverters.NvidiaThinkProviderReasoningModeNullableJsonConverter),
+
+            typeof(global::Deepgram.Realtime.JsonConverters.NvidiaThinkProviderTypeJsonConverter),
+
+            typeof(global::Deepgram.Realtime.JsonConverters.NvidiaThinkProviderTypeNullableJsonConverter),
+
             typeof(global::Deepgram.Realtime.JsonConverters.DeepgramThinkProviderModelJsonConverter),
 
             typeof(global::Deepgram.Realtime.JsonConverters.DeepgramThinkProviderModelNullableJsonConverter),
@@ -858,6 +870,10 @@ namespace Deepgram.Realtime
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.GroqThinkProviderReasoningMode), TypeInfoPropertyName = "GroqThinkProviderReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.GroqThinkProvider))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.GroqThinkProviderType), TypeInfoPropertyName = "GroqThinkProviderType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.NvidiaThinkProviderVersion), TypeInfoPropertyName = "NvidiaThinkProviderVersion2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.NvidiaThinkProviderReasoningMode), TypeInfoPropertyName = "NvidiaThinkProviderReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.NvidiaThinkProvider))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.NvidiaThinkProviderType), TypeInfoPropertyName = "NvidiaThinkProviderType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.DeepgramThinkProviderModel), TypeInfoPropertyName = "DeepgramThinkProviderModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.DeepgramThinkProviderVersion), TypeInfoPropertyName = "DeepgramThinkProviderVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.Realtime.DeepgramThinkProviderReasoningMode), TypeInfoPropertyName = "DeepgramThinkProviderReasoningMode2")]

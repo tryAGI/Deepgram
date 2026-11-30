@@ -195,6 +195,43 @@ namespace Deepgram.Realtime
             : throw new global::System.InvalidOperationException($"Expected union variant 'GroqThinkProvider' but the value was {ToString()}.");
 
         /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        public global::Deepgram.Realtime.NvidiaThinkProvider? NvidiaThinkProvider { get; init; }
+#else
+        public global::Deepgram.Realtime.NvidiaThinkProvider? NvidiaThinkProvider { get; }
+#endif
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(NvidiaThinkProvider))]
+#endif
+        public bool IsNvidiaThinkProvider => NvidiaThinkProvider != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickNvidiaThinkProvider(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Deepgram.Realtime.NvidiaThinkProvider? value)
+        {
+            value = NvidiaThinkProvider;
+            return IsNvidiaThinkProvider;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Deepgram.Realtime.NvidiaThinkProvider PickNvidiaThinkProvider() => NvidiaThinkProvider is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'NvidiaThinkProvider' but the value was {ToString()}.");
+
+        /// <summary>
         /// Deepgram-hosted language models for the Voice Agent think stage.
         /// </summary>
 #if NET6_0_OR_GREATER
@@ -348,6 +385,29 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator ThinkSettingsV1Provider(global::Deepgram.Realtime.NvidiaThinkProvider value) => new ThinkSettingsV1Provider((global::Deepgram.Realtime.NvidiaThinkProvider?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Deepgram.Realtime.NvidiaThinkProvider?(ThinkSettingsV1Provider @this) => @this.NvidiaThinkProvider;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public ThinkSettingsV1Provider(global::Deepgram.Realtime.NvidiaThinkProvider? value)
+        {
+            NvidiaThinkProvider = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static ThinkSettingsV1Provider FromNvidiaThinkProvider(global::Deepgram.Realtime.NvidiaThinkProvider? value) => new ThinkSettingsV1Provider(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public static implicit operator ThinkSettingsV1Provider(global::Deepgram.Realtime.DeepgramThinkProvider value) => new ThinkSettingsV1Provider((global::Deepgram.Realtime.DeepgramThinkProvider?)value);
 
         /// <summary>
@@ -377,6 +437,7 @@ namespace Deepgram.Realtime
             global::Deepgram.Realtime.AnthropicThinkProvider? anthropicThinkProvider,
             global::Deepgram.Realtime.GoogleThinkProvider? googleThinkProvider,
             global::Deepgram.Realtime.GroqThinkProvider? groqThinkProvider,
+            global::Deepgram.Realtime.NvidiaThinkProvider? nvidiaThinkProvider,
             global::Deepgram.Realtime.DeepgramThinkProvider? deepgramThinkProvider
             )
         {
@@ -385,6 +446,7 @@ namespace Deepgram.Realtime
             AnthropicThinkProvider = anthropicThinkProvider;
             GoogleThinkProvider = googleThinkProvider;
             GroqThinkProvider = groqThinkProvider;
+            NvidiaThinkProvider = nvidiaThinkProvider;
             DeepgramThinkProvider = deepgramThinkProvider;
         }
 
@@ -393,6 +455,7 @@ namespace Deepgram.Realtime
         /// </summary>
         public object? Object =>
             DeepgramThinkProvider as object ??
+            NvidiaThinkProvider as object ??
             GroqThinkProvider as object ??
             GoogleThinkProvider as object ??
             AnthropicThinkProvider as object ??
@@ -409,6 +472,7 @@ namespace Deepgram.Realtime
             AnthropicThinkProvider?.ToString() ??
             GoogleThinkProvider?.ToString() ??
             GroqThinkProvider?.ToString() ??
+            NvidiaThinkProvider?.ToString() ??
             DeepgramThinkProvider?.ToString()
             ;
 
@@ -417,7 +481,7 @@ namespace Deepgram.Realtime
         /// </summary>
         public bool Validate()
         {
-            return IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && IsGoogleThinkProvider && !IsGroqThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && IsGroqThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && IsDeepgramThinkProvider;
+            return IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && !IsNvidiaThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && !IsNvidiaThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && !IsNvidiaThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && IsGoogleThinkProvider && !IsGroqThinkProvider && !IsNvidiaThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && IsGroqThinkProvider && !IsNvidiaThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && IsNvidiaThinkProvider && !IsDeepgramThinkProvider || !IsOpenAiThinkProvider && !IsAwsBedrockThinkProvider && !IsAnthropicThinkProvider && !IsGoogleThinkProvider && !IsGroqThinkProvider && !IsNvidiaThinkProvider && IsDeepgramThinkProvider;
         }
 
         /// <summary>
@@ -429,6 +493,7 @@ namespace Deepgram.Realtime
             global::System.Func<global::Deepgram.Realtime.AnthropicThinkProvider, TResult>? anthropicThinkProvider = null,
             global::System.Func<global::Deepgram.Realtime.GoogleThinkProvider, TResult>? googleThinkProvider = null,
             global::System.Func<global::Deepgram.Realtime.GroqThinkProvider, TResult>? groqThinkProvider = null,
+            global::System.Func<global::Deepgram.Realtime.NvidiaThinkProvider, TResult>? nvidiaThinkProvider = null,
             global::System.Func<global::Deepgram.Realtime.DeepgramThinkProvider, TResult>? deepgramThinkProvider = null,
             bool validate = true)
         {
@@ -457,9 +522,13 @@ namespace Deepgram.Realtime
             {
                 return groqThinkProvider(__value4);
             }
-            else if (DeepgramThinkProvider is { } __value5 && deepgramThinkProvider != null)
+            else if (NvidiaThinkProvider is { } __value5 && nvidiaThinkProvider != null)
             {
-                return deepgramThinkProvider(__value5);
+                return nvidiaThinkProvider(__value5);
+            }
+            else if (DeepgramThinkProvider is { } __value6 && deepgramThinkProvider != null)
+            {
+                return deepgramThinkProvider(__value6);
             }
 
             return default(TResult);
@@ -479,6 +548,8 @@ namespace Deepgram.Realtime
 
             global::System.Action<global::Deepgram.Realtime.GroqThinkProvider>? groqThinkProvider = null,
 
+            global::System.Action<global::Deepgram.Realtime.NvidiaThinkProvider>? nvidiaThinkProvider = null,
+
             global::System.Action<global::Deepgram.Realtime.DeepgramThinkProvider>? deepgramThinkProvider = null,
             bool validate = true)
         {
@@ -507,9 +578,13 @@ namespace Deepgram.Realtime
             {
                 groqThinkProvider?.Invoke(__value4);
             }
-            else if (DeepgramThinkProvider is { } __value5)
+            else if (NvidiaThinkProvider is { } __value5)
             {
-                deepgramThinkProvider?.Invoke(__value5);
+                nvidiaThinkProvider?.Invoke(__value5);
+            }
+            else if (DeepgramThinkProvider is { } __value6)
+            {
+                deepgramThinkProvider?.Invoke(__value6);
             }
         }
 
@@ -522,6 +597,7 @@ namespace Deepgram.Realtime
             global::System.Action<global::Deepgram.Realtime.AnthropicThinkProvider>? anthropicThinkProvider = null,
             global::System.Action<global::Deepgram.Realtime.GoogleThinkProvider>? googleThinkProvider = null,
             global::System.Action<global::Deepgram.Realtime.GroqThinkProvider>? groqThinkProvider = null,
+            global::System.Action<global::Deepgram.Realtime.NvidiaThinkProvider>? nvidiaThinkProvider = null,
             global::System.Action<global::Deepgram.Realtime.DeepgramThinkProvider>? deepgramThinkProvider = null,
             bool validate = true)
         {
@@ -550,9 +626,13 @@ namespace Deepgram.Realtime
             {
                 groqThinkProvider?.Invoke(__value4);
             }
-            else if (DeepgramThinkProvider is { } __value5)
+            else if (NvidiaThinkProvider is { } __value5)
             {
-                deepgramThinkProvider?.Invoke(__value5);
+                nvidiaThinkProvider?.Invoke(__value5);
+            }
+            else if (DeepgramThinkProvider is { } __value6)
+            {
+                deepgramThinkProvider?.Invoke(__value6);
             }
         }
 
@@ -573,6 +653,8 @@ namespace Deepgram.Realtime
                 typeof(global::Deepgram.Realtime.GoogleThinkProvider),
                 GroqThinkProvider,
                 typeof(global::Deepgram.Realtime.GroqThinkProvider),
+                NvidiaThinkProvider,
+                typeof(global::Deepgram.Realtime.NvidiaThinkProvider),
                 DeepgramThinkProvider,
                 typeof(global::Deepgram.Realtime.DeepgramThinkProvider),
             };
@@ -596,6 +678,7 @@ namespace Deepgram.Realtime
                 global::System.Collections.Generic.EqualityComparer<global::Deepgram.Realtime.AnthropicThinkProvider?>.Default.Equals(AnthropicThinkProvider, other.AnthropicThinkProvider) &&
                 global::System.Collections.Generic.EqualityComparer<global::Deepgram.Realtime.GoogleThinkProvider?>.Default.Equals(GoogleThinkProvider, other.GoogleThinkProvider) &&
                 global::System.Collections.Generic.EqualityComparer<global::Deepgram.Realtime.GroqThinkProvider?>.Default.Equals(GroqThinkProvider, other.GroqThinkProvider) &&
+                global::System.Collections.Generic.EqualityComparer<global::Deepgram.Realtime.NvidiaThinkProvider?>.Default.Equals(NvidiaThinkProvider, other.NvidiaThinkProvider) &&
                 global::System.Collections.Generic.EqualityComparer<global::Deepgram.Realtime.DeepgramThinkProvider?>.Default.Equals(DeepgramThinkProvider, other.DeepgramThinkProvider)
                 ;
         }

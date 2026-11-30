@@ -72,7 +72,13 @@ namespace Deepgram.Realtime.JsonConverters
             if (__jsonProps.Contains("temperature")) __score5++;
             if (__jsonProps.Contains("type")) __score5++;
             if (__jsonProps.Contains("version")) __score5++;
-            if (__jsonProps.Contains("voice_prompt_opt_out")) __score5++;
+            var __score6 = 0;
+            if (__jsonProps.Contains("model")) __score6++;
+            if (__jsonProps.Contains("reasoning_mode")) __score6++;
+            if (__jsonProps.Contains("temperature")) __score6++;
+            if (__jsonProps.Contains("type")) __score6++;
+            if (__jsonProps.Contains("version")) __score6++;
+            if (__jsonProps.Contains("voice_prompt_opt_out")) __score6++;
             var __bestScore = 0;
             var __bestIndex = -1;
             if (__score0 > __bestScore) { __bestScore = __score0; __bestIndex = 0; }
@@ -81,12 +87,14 @@ namespace Deepgram.Realtime.JsonConverters
             if (__score3 > __bestScore) { __bestScore = __score3; __bestIndex = 3; }
             if (__score4 > __bestScore) { __bestScore = __score4; __bestIndex = 4; }
             if (__score5 > __bestScore) { __bestScore = __score5; __bestIndex = 5; }
+            if (__score6 > __bestScore) { __bestScore = __score6; __bestIndex = 6; }
 
             global::Deepgram.Realtime.OpenAiThinkProvider? openAiThinkProvider = default;
             global::Deepgram.Realtime.AwsBedrockThinkProvider? awsBedrockThinkProvider = default;
             global::Deepgram.Realtime.AnthropicThinkProvider? anthropicThinkProvider = default;
             global::Deepgram.Realtime.GoogleThinkProvider? googleThinkProvider = default;
             global::Deepgram.Realtime.GroqThinkProvider? groqThinkProvider = default;
+            global::Deepgram.Realtime.NvidiaThinkProvider? nvidiaThinkProvider = default;
             global::Deepgram.Realtime.DeepgramThinkProvider? deepgramThinkProvider = default;
             if (__bestIndex >= 0)
             {
@@ -189,6 +197,25 @@ namespace Deepgram.Realtime.JsonConverters
                 {
                     try
                     {
+                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.Realtime.NvidiaThinkProvider), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.Realtime.NvidiaThinkProvider> ??
+                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.Realtime.NvidiaThinkProvider).Name}");
+                        nvidiaThinkProvider = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                    }
+                    catch (global::System.Text.Json.JsonException)
+                    {
+                    }
+                    catch (global::System.InvalidOperationException)
+                    {
+                    }
+                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                    {
+                        // Legacy enum converters signal an incompatible JSON token with this exception.
+                    }
+                }
+                else if (__bestIndex == 6)
+                {
+                    try
+                    {
                         var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.Realtime.DeepgramThinkProvider), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.Realtime.DeepgramThinkProvider> ??
                                        throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.Realtime.DeepgramThinkProvider).Name}");
                         deepgramThinkProvider = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
@@ -206,7 +233,7 @@ namespace Deepgram.Realtime.JsonConverters
                 }
             }
 
-            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && deepgramThinkProvider == null)
+            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && nvidiaThinkProvider == null && deepgramThinkProvider == null)
             {
                 try
                 {
@@ -227,7 +254,7 @@ namespace Deepgram.Realtime.JsonConverters
                 }
             }
 
-            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && deepgramThinkProvider == null)
+            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && nvidiaThinkProvider == null && deepgramThinkProvider == null)
             {
                 try
                 {
@@ -248,7 +275,7 @@ namespace Deepgram.Realtime.JsonConverters
                 }
             }
 
-            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && deepgramThinkProvider == null)
+            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && nvidiaThinkProvider == null && deepgramThinkProvider == null)
             {
                 try
                 {
@@ -269,7 +296,7 @@ namespace Deepgram.Realtime.JsonConverters
                 }
             }
 
-            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && deepgramThinkProvider == null)
+            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && nvidiaThinkProvider == null && deepgramThinkProvider == null)
             {
                 try
                 {
@@ -290,7 +317,7 @@ namespace Deepgram.Realtime.JsonConverters
                 }
             }
 
-            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && deepgramThinkProvider == null)
+            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && nvidiaThinkProvider == null && deepgramThinkProvider == null)
             {
                 try
                 {
@@ -311,7 +338,28 @@ namespace Deepgram.Realtime.JsonConverters
                 }
             }
 
-            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && deepgramThinkProvider == null)
+            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && nvidiaThinkProvider == null && deepgramThinkProvider == null)
+            {
+                try
+                {
+
+                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.Realtime.NvidiaThinkProvider), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.Realtime.NvidiaThinkProvider> ??
+                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.Realtime.NvidiaThinkProvider).Name}");
+                    nvidiaThinkProvider = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                }
+                catch (global::System.Text.Json.JsonException)
+                {
+                }
+                catch (global::System.InvalidOperationException)
+                {
+                }
+                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                {
+                    // Legacy enum converters signal an incompatible JSON token with this exception.
+                }
+            }
+
+            if (openAiThinkProvider == null && awsBedrockThinkProvider == null && anthropicThinkProvider == null && googleThinkProvider == null && groqThinkProvider == null && nvidiaThinkProvider == null && deepgramThinkProvider == null)
             {
                 try
                 {
@@ -343,12 +391,14 @@ namespace Deepgram.Realtime.JsonConverters
 
                 groqThinkProvider,
 
+                nvidiaThinkProvider,
+
                 deepgramThinkProvider
                 );
 
             if (!__value.Validate())
             {
-                throw new global::System.Text.Json.JsonException($"Invalid JSON format for OneOf<{typeof(global::Deepgram.Realtime.OpenAiThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AwsBedrockThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AnthropicThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GoogleThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GroqThinkProvider).Name}, {typeof(global::Deepgram.Realtime.DeepgramThinkProvider).Name}>");
+                throw new global::System.Text.Json.JsonException($"Invalid JSON format for OneOf<{typeof(global::Deepgram.Realtime.OpenAiThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AwsBedrockThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AnthropicThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GoogleThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GroqThinkProvider).Name}, {typeof(global::Deepgram.Realtime.NvidiaThinkProvider).Name}, {typeof(global::Deepgram.Realtime.DeepgramThinkProvider).Name}>");
             }
 
             return __value;
@@ -366,7 +416,7 @@ namespace Deepgram.Realtime.JsonConverters
 
             if (!value.Validate())
             {
-                throw new global::System.Text.Json.JsonException($"Invalid OneOf<{typeof(global::Deepgram.Realtime.OpenAiThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AwsBedrockThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AnthropicThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GoogleThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GroqThinkProvider).Name}, {typeof(global::Deepgram.Realtime.DeepgramThinkProvider).Name}> object.");
+                throw new global::System.Text.Json.JsonException($"Invalid OneOf<{typeof(global::Deepgram.Realtime.OpenAiThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AwsBedrockThinkProvider).Name}, {typeof(global::Deepgram.Realtime.AnthropicThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GoogleThinkProvider).Name}, {typeof(global::Deepgram.Realtime.GroqThinkProvider).Name}, {typeof(global::Deepgram.Realtime.NvidiaThinkProvider).Name}, {typeof(global::Deepgram.Realtime.DeepgramThinkProvider).Name}> object.");
             }
 
             if (value.IsOpenAiThinkProvider)
@@ -398,6 +448,12 @@ namespace Deepgram.Realtime.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.Realtime.GroqThinkProvider), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.Realtime.GroqThinkProvider?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.Realtime.GroqThinkProvider).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickGroqThinkProvider(), typeInfo);
+            }
+            else if (value.IsNvidiaThinkProvider)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.Realtime.NvidiaThinkProvider), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.Realtime.NvidiaThinkProvider?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.Realtime.NvidiaThinkProvider).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickNvidiaThinkProvider(), typeInfo);
             }
             else if (value.IsDeepgramThinkProvider)
             {
