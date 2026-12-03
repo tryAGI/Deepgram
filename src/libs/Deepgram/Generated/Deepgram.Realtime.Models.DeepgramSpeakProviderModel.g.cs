@@ -275,6 +275,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxAishaEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxAjayHi,
         /// <summary>
         ///
@@ -284,6 +288,18 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxAlfredoEs,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxAliciaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxAlmaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxAmaEn,
         /// <summary>
         ///
         /// </summary>
@@ -319,7 +335,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxAruzhanEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxAxelSv,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxAyanaEn,
         /// <summary>
         ///
         /// </summary>
@@ -387,6 +411,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxBukolaEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxCamilleFr,
         /// <summary>
         ///
@@ -423,6 +451,18 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxCiaraEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxClaireEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxClarkEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxClaudiaPt,
         /// <summary>
         ///
@@ -455,6 +495,30 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxDawitEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxDeclanEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxDeepaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxDeepakEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxDeniseEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxDennisEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxDenysUk,
         /// <summary>
         ///
@@ -463,7 +527,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxDevonEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxDewiId,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxDianeEn,
         /// <summary>
         ///
         /// </summary>
@@ -491,7 +563,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxDouglasEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxDrewEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxDritaEn,
         /// <summary>
         ///
         /// </summary>
@@ -511,7 +591,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxElijahEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxEliseEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxElmarieEn,
         /// <summary>
         ///
         /// </summary>
@@ -547,6 +635,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxFarahEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxFedericoIt,
         /// <summary>
         ///
@@ -567,6 +659,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxFlorenceEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxFlorianFr,
         /// <summary>
         ///
@@ -580,6 +676,14 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxGerganaBg,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxGinaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxGiorgioEn,
         /// <summary>
         ///
         /// </summary>
@@ -603,7 +707,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxGunelEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxGustavoEs,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxHalEn,
         /// <summary>
         ///
         /// </summary>
@@ -615,7 +727,19 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxHaoEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxHaoranZh,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxHarpreetEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxHarrietEn,
         /// <summary>
         ///
         /// </summary>
@@ -631,11 +755,23 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxHendrikEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxHetalGu,
         /// <summary>
         ///
         /// </summary>
+        FluxHoaEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxHoaVi,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxHollyEn,
         /// <summary>
         ///
         /// </summary>
@@ -648,6 +784,10 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxIdaNo,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxIngridEn,
         /// <summary>
         ///
         /// </summary>
@@ -679,6 +819,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxJamilaEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxJanineDe,
         /// <summary>
         ///
@@ -691,7 +835,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxJessEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxJianZh,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxJiayiEn,
         /// <summary>
         ///
         /// </summary>
@@ -704,6 +856,10 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxJomarTl,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxJordanEn,
         /// <summary>
         ///
         /// </summary>
@@ -743,7 +899,19 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxKamranEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxKarimEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxKatjaSl,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxKatyaEn,
         /// <summary>
         ///
         /// </summary>
@@ -771,11 +939,23 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxKlaraEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxKofiEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxKonradPl,
         /// <summary>
         ///
         /// </summary>
         FluxKostasEl,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxKristaEn,
         /// <summary>
         ///
         /// </summary>
@@ -787,7 +967,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxLeonEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxLeonieDe,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxLevanEn,
         /// <summary>
         ///
         /// </summary>
@@ -799,7 +987,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxLorenaEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxLotteNl,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxLucieEn,
         /// <summary>
         ///
         /// </summary>
@@ -807,7 +1003,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxLukeEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxLuukNl,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxMadhuraEn,
         /// <summary>
         ///
         /// </summary>
@@ -816,6 +1020,10 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxMagdalenaDe,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxMalalaiEn,
         /// <summary>
         ///
         /// </summary>
@@ -831,6 +1039,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxManziEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxMarceloEn,
         /// <summary>
         ///
@@ -840,6 +1052,10 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxMarcusEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxMargaretEn,
         /// <summary>
         ///
         /// </summary>
@@ -875,6 +1091,14 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxMayaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxMbaliEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxMeenaEn,
         /// <summary>
         ///
@@ -892,6 +1116,10 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxMihaelaHr,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxMikelEn,
         /// <summary>
         ///
         /// </summary>
@@ -915,6 +1143,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxModouEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxMoniqueNl,
         /// <summary>
         ///
@@ -924,6 +1156,14 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxNadineDe,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxNandiniEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxNasreenEn,
         /// <summary>
         ///
         /// </summary>
@@ -955,11 +1195,19 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxNoraEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxNozomiJa,
         /// <summary>
         ///
         /// </summary>
         FluxOlgaRu,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxOmarEn,
         /// <summary>
         ///
         /// </summary>
@@ -976,6 +1224,10 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxPaolaIt,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxPascalEn,
         /// <summary>
         ///
         /// </summary>
@@ -1031,11 +1283,27 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxRaffaeleEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxRahulHi,
         /// <summary>
         ///
         /// </summary>
+        FluxRajeshEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxRajeshHi,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRamonEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRanjitEn,
         /// <summary>
         ///
         /// </summary>
@@ -1047,7 +1315,23 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxRayEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxRenatoPt,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxReneeEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRezaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRicardoEn,
         /// <summary>
         ///
         /// </summary>
@@ -1059,7 +1343,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxRinaEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxRituHi,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRiyaEn,
         /// <summary>
         ///
         /// </summary>
@@ -1067,7 +1359,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxRobbieEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxRobertoPt,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRobynEn,
         /// <summary>
         ///
         /// </summary>
@@ -1079,7 +1379,19 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxRohanEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxRolfDe,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRossEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRoyaEn,
         /// <summary>
         ///
         /// </summary>
@@ -1091,11 +1403,35 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxRukundoEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxRussEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxSabbirBn,
         /// <summary>
         ///
         /// </summary>
+        FluxSaimaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxSandipEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxSandyEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxSanneNl,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxSashaEn,
         /// <summary>
         ///
         /// </summary>
@@ -1104,6 +1440,14 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxSeanEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxSelmaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxSergeiEn,
         /// <summary>
         ///
         /// </summary>
@@ -1139,6 +1483,14 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxSiyaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxSmritiEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxSnehaMr,
         /// <summary>
         ///
@@ -1159,6 +1511,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxSoraEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxSowmyaTa,
         /// <summary>
         ///
@@ -1168,6 +1524,14 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxStefanoIt,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxStephEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxSteveEn,
         /// <summary>
         ///
         /// </summary>
@@ -1187,7 +1551,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxTamaraEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxTannerEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxTaraEn,
         /// <summary>
         ///
         /// </summary>
@@ -1195,7 +1567,19 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxTeganEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxTeguhId,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxTeklaEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxThandiEn,
         /// <summary>
         ///
         /// </summary>
@@ -1203,7 +1587,15 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxTiagoEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxTiborHu,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxTobiEn,
         /// <summary>
         ///
         /// </summary>
@@ -1228,6 +1620,10 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         FluxValentinaEs,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxVanessaEn,
         /// <summary>
         ///
         /// </summary>
@@ -1275,11 +1671,19 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxWarrenEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxWenboZh,
         /// <summary>
         ///
         /// </summary>
         FluxWenjingZh,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxWernerEn,
         /// <summary>
         ///
         /// </summary>
@@ -1295,6 +1699,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxYaredEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxYasmineFr,
         /// <summary>
         ///
@@ -1307,6 +1715,10 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxYueEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxYutingZh,
         /// <summary>
         ///
@@ -1315,11 +1727,23 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
+        FluxZeynepEn,
+        /// <summary>
+        ///
+        /// </summary>
         FluxZeynepTr,
         /// <summary>
         ///
         /// </summary>
         FluxZhenZh,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxZoeEn,
+        /// <summary>
+        ///
+        /// </summary>
+        FluxZoranEn,
         /// <summary>
         ///
         /// </summary>
@@ -1404,9 +1828,13 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxAfsanaBn => "flux-afsana-bn",
                 DeepgramSpeakProviderModel.FluxAgneseLv => "flux-agnese-lv",
                 DeepgramSpeakProviderModel.FluxAinaEs => "flux-aina-es",
+                DeepgramSpeakProviderModel.FluxAishaEn => "flux-aisha-en",
                 DeepgramSpeakProviderModel.FluxAjayHi => "flux-ajay-hi",
                 DeepgramSpeakProviderModel.FluxAlexisEn => "flux-alexis-en",
                 DeepgramSpeakProviderModel.FluxAlfredoEs => "flux-alfredo-es",
+                DeepgramSpeakProviderModel.FluxAliciaEn => "flux-alicia-en",
+                DeepgramSpeakProviderModel.FluxAlmaEn => "flux-alma-en",
+                DeepgramSpeakProviderModel.FluxAmaEn => "flux-ama-en",
                 DeepgramSpeakProviderModel.FluxAmbreenUr => "flux-ambreen-ur",
                 DeepgramSpeakProviderModel.FluxAndreiRu => "flux-andrei-ru",
                 DeepgramSpeakProviderModel.FluxAngelaIt => "flux-angela-it",
@@ -1415,7 +1843,9 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxArjunHi => "flux-arjun-hi",
                 DeepgramSpeakProviderModel.FluxArnaudFr => "flux-arnaud-fr",
                 DeepgramSpeakProviderModel.FluxArturPt => "flux-artur-pt",
+                DeepgramSpeakProviderModel.FluxAruzhanEn => "flux-aruzhan-en",
                 DeepgramSpeakProviderModel.FluxAxelSv => "flux-axel-sv",
+                DeepgramSpeakProviderModel.FluxAyanaEn => "flux-ayana-en",
                 DeepgramSpeakProviderModel.FluxAyumiJa => "flux-ayumi-ja",
                 DeepgramSpeakProviderModel.FluxBartoszPl => "flux-bartosz-pl",
                 DeepgramSpeakProviderModel.FluxBenceHu => "flux-bence-hu",
@@ -1432,6 +1862,7 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxBrookeEn => "flux-brooke-en",
                 DeepgramSpeakProviderModel.FluxBruceEn => "flux-bruce-en",
                 DeepgramSpeakProviderModel.FluxBrunoPt => "flux-bruno-pt",
+                DeepgramSpeakProviderModel.FluxBukolaEn => "flux-bukola-en",
                 DeepgramSpeakProviderModel.FluxCamilleFr => "flux-camille-fr",
                 DeepgramSpeakProviderModel.FluxCarmenEs => "flux-carmen-es",
                 DeepgramSpeakProviderModel.FluxCatarinaPt => "flux-catarina-pt",
@@ -1441,6 +1872,9 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxChiayingZh => "flux-chiaying-zh",
                 DeepgramSpeakProviderModel.FluxChloeFr => "flux-chloe-fr",
                 DeepgramSpeakProviderModel.FluxChristianDe => "flux-christian-de",
+                DeepgramSpeakProviderModel.FluxCiaraEn => "flux-ciara-en",
+                DeepgramSpeakProviderModel.FluxClaireEn => "flux-claire-en",
+                DeepgramSpeakProviderModel.FluxClarkEn => "flux-clark-en",
                 DeepgramSpeakProviderModel.FluxClaudiaPt => "flux-claudia-pt",
                 DeepgramSpeakProviderModel.FluxCliffEn => "flux-cliff-en",
                 DeepgramSpeakProviderModel.FluxColeEn => "flux-cole-en",
@@ -1449,21 +1883,33 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxCosminRo => "flux-cosmin-ro",
                 DeepgramSpeakProviderModel.FluxDaliborHr => "flux-dalibor-hr",
                 DeepgramSpeakProviderModel.FluxDanijelaHr => "flux-danijela-hr",
+                DeepgramSpeakProviderModel.FluxDawitEn => "flux-dawit-en",
+                DeepgramSpeakProviderModel.FluxDeclanEn => "flux-declan-en",
+                DeepgramSpeakProviderModel.FluxDeepaEn => "flux-deepa-en",
+                DeepgramSpeakProviderModel.FluxDeepakEn => "flux-deepak-en",
+                DeepgramSpeakProviderModel.FluxDeniseEn => "flux-denise-en",
+                DeepgramSpeakProviderModel.FluxDennisEn => "flux-dennis-en",
                 DeepgramSpeakProviderModel.FluxDenysUk => "flux-denys-uk",
                 DeepgramSpeakProviderModel.FluxDesislavaBg => "flux-desislava-bg",
+                DeepgramSpeakProviderModel.FluxDevonEn => "flux-devon-en",
                 DeepgramSpeakProviderModel.FluxDewiId => "flux-dewi-id",
+                DeepgramSpeakProviderModel.FluxDianeEn => "flux-diane-en",
                 DeepgramSpeakProviderModel.FluxDilekTr => "flux-dilek-tr",
                 DeepgramSpeakProviderModel.FluxDirkNl => "flux-dirk-nl",
                 DeepgramSpeakProviderModel.FluxDivyaHi => "flux-divya-hi",
                 DeepgramSpeakProviderModel.FluxDomagojHr => "flux-domagoj-hr",
                 DeepgramSpeakProviderModel.FluxDominikaSk => "flux-dominika-sk",
                 DeepgramSpeakProviderModel.FluxDonovanEn => "flux-donovan-en",
+                DeepgramSpeakProviderModel.FluxDouglasEn => "flux-douglas-en",
                 DeepgramSpeakProviderModel.FluxDrewEn => "flux-drew-en",
+                DeepgramSpeakProviderModel.FluxDritaEn => "flux-drita-en",
                 DeepgramSpeakProviderModel.FluxDuvanEs => "flux-duvan-es",
                 DeepgramSpeakProviderModel.FluxEcemTr => "flux-ecem-tr",
                 DeepgramSpeakProviderModel.FluxEdgarsLv => "flux-edgars-lv",
                 DeepgramSpeakProviderModel.FluxEduardoEs => "flux-eduardo-es",
+                DeepgramSpeakProviderModel.FluxElijahEn => "flux-elijah-en",
                 DeepgramSpeakProviderModel.FluxEliseEn => "flux-elise-en",
+                DeepgramSpeakProviderModel.FluxElmarieEn => "flux-elmarie-en",
                 DeepgramSpeakProviderModel.FluxEmreTr => "flux-emre-tr",
                 DeepgramSpeakProviderModel.FluxErlendNo => "flux-erlend-no",
                 DeepgramSpeakProviderModel.FluxErnestoEs => "flux-ernesto-es",
@@ -1472,32 +1918,45 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxEunjiKo => "flux-eunji-ko",
                 DeepgramSpeakProviderModel.FluxEwaPl => "flux-ewa-pl",
                 DeepgramSpeakProviderModel.FluxFajarId => "flux-fajar-id",
+                DeepgramSpeakProviderModel.FluxFarahEn => "flux-farah-en",
                 DeepgramSpeakProviderModel.FluxFedericoIt => "flux-federico-it",
                 DeepgramSpeakProviderModel.FluxFernandaEs => "flux-fernanda-es",
                 DeepgramSpeakProviderModel.FluxFiorellaEs => "flux-fiorella-es",
                 DeepgramSpeakProviderModel.FluxFitriId => "flux-fitri-id",
                 DeepgramSpeakProviderModel.FluxFleurNl => "flux-fleur-nl",
+                DeepgramSpeakProviderModel.FluxFlorenceEn => "flux-florence-en",
                 DeepgramSpeakProviderModel.FluxFlorianFr => "flux-florian-fr",
                 DeepgramSpeakProviderModel.FluxFridaSv => "flux-frida-sv",
                 DeepgramSpeakProviderModel.FluxGemmaEn => "flux-gemma-en",
                 DeepgramSpeakProviderModel.FluxGerganaBg => "flux-gergana-bg",
+                DeepgramSpeakProviderModel.FluxGinaEn => "flux-gina-en",
+                DeepgramSpeakProviderModel.FluxGiorgioEn => "flux-giorgio-en",
                 DeepgramSpeakProviderModel.FluxGiorgioIt => "flux-giorgio-it",
                 DeepgramSpeakProviderModel.FluxGizemTr => "flux-gizem-tr",
                 DeepgramSpeakProviderModel.FluxGodaLt => "flux-goda-lt",
                 DeepgramSpeakProviderModel.FluxGokulTa => "flux-gokul-ta",
                 DeepgramSpeakProviderModel.FluxGregorSl => "flux-gregor-sl",
+                DeepgramSpeakProviderModel.FluxGunelEn => "flux-gunel-en",
                 DeepgramSpeakProviderModel.FluxGustavoEs => "flux-gustavo-es",
+                DeepgramSpeakProviderModel.FluxHalEn => "flux-hal-en",
                 DeepgramSpeakProviderModel.FluxHaleyEn => "flux-haley-en",
                 DeepgramSpeakProviderModel.FluxHannahEn => "flux-hannah-en",
+                DeepgramSpeakProviderModel.FluxHaoEn => "flux-hao-en",
                 DeepgramSpeakProviderModel.FluxHaoranZh => "flux-haoran-zh",
+                DeepgramSpeakProviderModel.FluxHarpreetEn => "flux-harpreet-en",
+                DeepgramSpeakProviderModel.FluxHarrietEn => "flux-harriet-en",
                 DeepgramSpeakProviderModel.FluxHayatoJa => "flux-hayato-ja",
                 DeepgramSpeakProviderModel.FluxHaziqMs => "flux-haziq-ms",
                 DeepgramSpeakProviderModel.FluxHeatherEn => "flux-heather-en",
+                DeepgramSpeakProviderModel.FluxHendrikEn => "flux-hendrik-en",
                 DeepgramSpeakProviderModel.FluxHetalGu => "flux-hetal-gu",
+                DeepgramSpeakProviderModel.FluxHoaEn => "flux-hoa-en",
                 DeepgramSpeakProviderModel.FluxHoaVi => "flux-hoa-vi",
+                DeepgramSpeakProviderModel.FluxHollyEn => "flux-holly-en",
                 DeepgramSpeakProviderModel.FluxHugoPt => "flux-hugo-pt",
                 DeepgramSpeakProviderModel.FluxHyunwooKo => "flux-hyunwoo-ko",
                 DeepgramSpeakProviderModel.FluxIdaNo => "flux-ida-no",
+                DeepgramSpeakProviderModel.FluxIngridEn => "flux-ingrid-en",
                 DeepgramSpeakProviderModel.FluxIoanaRo => "flux-ioana-ro",
                 DeepgramSpeakProviderModel.FluxIreneNl => "flux-irene-nl",
                 DeepgramSpeakProviderModel.FluxIshratBn => "flux-ishrat-bn",
@@ -1505,13 +1964,17 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxJackEn => "flux-jack-en",
                 DeepgramSpeakProviderModel.FluxJaimeEs => "flux-jaime-es",
                 DeepgramSpeakProviderModel.FluxJakubCs => "flux-jakub-cs",
+                DeepgramSpeakProviderModel.FluxJamilaEn => "flux-jamila-en",
                 DeepgramSpeakProviderModel.FluxJanineDe => "flux-janine-de",
                 DeepgramSpeakProviderModel.FluxJasnaHr => "flux-jasna-hr",
                 DeepgramSpeakProviderModel.FluxJeromeTl => "flux-jerome-tl",
+                DeepgramSpeakProviderModel.FluxJessEn => "flux-jess-en",
                 DeepgramSpeakProviderModel.FluxJianZh => "flux-jian-zh",
+                DeepgramSpeakProviderModel.FluxJiayiEn => "flux-jiayi-en",
                 DeepgramSpeakProviderModel.FluxJieZh => "flux-jie-zh",
                 DeepgramSpeakProviderModel.FluxJigneshGu => "flux-jignesh-gu",
                 DeepgramSpeakProviderModel.FluxJomarTl => "flux-jomar-tl",
+                DeepgramSpeakProviderModel.FluxJordanEn => "flux-jordan-en",
                 DeepgramSpeakProviderModel.FluxJordiCa => "flux-jordi-ca",
                 DeepgramSpeakProviderModel.FluxJosipaHr => "flux-josipa-hr",
                 DeepgramSpeakProviderModel.FluxJuditCa => "flux-judit-ca",
@@ -1521,31 +1984,46 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxJyotiHi => "flux-jyoti-hi",
                 DeepgramSpeakProviderModel.FluxKacperPl => "flux-kacper-pl",
                 DeepgramSpeakProviderModel.FluxKaiEn => "flux-kai-en",
+                DeepgramSpeakProviderModel.FluxKamranEn => "flux-kamran-en",
+                DeepgramSpeakProviderModel.FluxKarimEn => "flux-karim-en",
                 DeepgramSpeakProviderModel.FluxKatjaSl => "flux-katja-sl",
+                DeepgramSpeakProviderModel.FluxKatyaEn => "flux-katya-en",
                 DeepgramSpeakProviderModel.FluxKavyaTa => "flux-kavya-ta",
                 DeepgramSpeakProviderModel.FluxKelseyEn => "flux-kelsey-en",
                 DeepgramSpeakProviderModel.FluxKingaHu => "flux-kinga-hu",
                 DeepgramSpeakProviderModel.FluxKirillRu => "flux-kirill-ru",
                 DeepgramSpeakProviderModel.FluxKirsiFi => "flux-kirsi-fi",
                 DeepgramSpeakProviderModel.FluxKitEn => "flux-kit-en",
+                DeepgramSpeakProviderModel.FluxKlaraEn => "flux-klara-en",
+                DeepgramSpeakProviderModel.FluxKofiEn => "flux-kofi-en",
                 DeepgramSpeakProviderModel.FluxKonradPl => "flux-konrad-pl",
                 DeepgramSpeakProviderModel.FluxKostasEl => "flux-kostas-el",
+                DeepgramSpeakProviderModel.FluxKristaEn => "flux-krista-en",
                 DeepgramSpeakProviderModel.FluxKuanyuZh => "flux-kuanyu-zh",
                 DeepgramSpeakProviderModel.FluxLeandroPt => "flux-leandro-pt",
+                DeepgramSpeakProviderModel.FluxLeonEn => "flux-leon-en",
                 DeepgramSpeakProviderModel.FluxLeonieDe => "flux-leonie-de",
+                DeepgramSpeakProviderModel.FluxLevanEn => "flux-levan-en",
                 DeepgramSpeakProviderModel.FluxLiezelTl => "flux-liezel-tl",
                 DeepgramSpeakProviderModel.FluxLijuanZh => "flux-lijuan-zh",
+                DeepgramSpeakProviderModel.FluxLorenaEn => "flux-lorena-en",
                 DeepgramSpeakProviderModel.FluxLotteNl => "flux-lotte-nl",
+                DeepgramSpeakProviderModel.FluxLucieEn => "flux-lucie-en",
                 DeepgramSpeakProviderModel.FluxLudvigSv => "flux-ludvig-sv",
+                DeepgramSpeakProviderModel.FluxLukeEn => "flux-luke-en",
                 DeepgramSpeakProviderModel.FluxLuukNl => "flux-luuk-nl",
+                DeepgramSpeakProviderModel.FluxMadhuraEn => "flux-madhura-en",
                 DeepgramSpeakProviderModel.FluxMaeveEn => "flux-maeve-en",
                 DeepgramSpeakProviderModel.FluxMagdalenaDe => "flux-magdalena-de",
+                DeepgramSpeakProviderModel.FluxMalalaiEn => "flux-malalai-en",
                 DeepgramSpeakProviderModel.FluxMamunBn => "flux-mamun-bn",
                 DeepgramSpeakProviderModel.FluxManjunathKn => "flux-manjunath-kn",
                 DeepgramSpeakProviderModel.FluxManlokZh => "flux-manlok-zh",
+                DeepgramSpeakProviderModel.FluxManziEn => "flux-manzi-en",
                 DeepgramSpeakProviderModel.FluxMarceloEn => "flux-marcelo-en",
                 DeepgramSpeakProviderModel.FluxMarciaPt => "flux-marcia-pt",
                 DeepgramSpeakProviderModel.FluxMarcusEn => "flux-marcus-en",
+                DeepgramSpeakProviderModel.FluxMargaretEn => "flux-margaret-en",
                 DeepgramSpeakProviderModel.FluxMarianaPt => "flux-mariana-pt",
                 DeepgramSpeakProviderModel.FluxMartaPt => "flux-marta-pt",
                 DeepgramSpeakProviderModel.FluxMartinEs => "flux-martin-es",
@@ -1554,19 +2032,25 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxMatteoIt => "flux-matteo-it",
                 DeepgramSpeakProviderModel.FluxMauricioEs => "flux-mauricio-es",
                 DeepgramSpeakProviderModel.FluxMaximRu => "flux-maxim-ru",
+                DeepgramSpeakProviderModel.FluxMayaEn => "flux-maya-en",
+                DeepgramSpeakProviderModel.FluxMbaliEn => "flux-mbali-en",
                 DeepgramSpeakProviderModel.FluxMeenaEn => "flux-meena-en",
                 DeepgramSpeakProviderModel.FluxMeghanEn => "flux-meghan-en",
                 DeepgramSpeakProviderModel.FluxMehmetTr => "flux-mehmet-tr",
                 DeepgramSpeakProviderModel.FluxMiguelPt => "flux-miguel-pt",
                 DeepgramSpeakProviderModel.FluxMihaelaHr => "flux-mihaela-hr",
+                DeepgramSpeakProviderModel.FluxMikelEn => "flux-mikel-en",
                 DeepgramSpeakProviderModel.FluxMikhailRu => "flux-mikhail-ru",
                 DeepgramSpeakProviderModel.FluxMikyungKo => "flux-mikyung-ko",
                 DeepgramSpeakProviderModel.FluxMilesEn => "flux-miles-en",
                 DeepgramSpeakProviderModel.FluxMinhVi => "flux-minh-vi",
                 DeepgramSpeakProviderModel.FluxMinjunKo => "flux-minjun-ko",
+                DeepgramSpeakProviderModel.FluxModouEn => "flux-modou-en",
                 DeepgramSpeakProviderModel.FluxMoniqueNl => "flux-monique-nl",
                 DeepgramSpeakProviderModel.FluxMoritzDe => "flux-moritz-de",
                 DeepgramSpeakProviderModel.FluxNadineDe => "flux-nadine-de",
+                DeepgramSpeakProviderModel.FluxNandiniEn => "flux-nandini-en",
+                DeepgramSpeakProviderModel.FluxNasreenEn => "flux-nasreen-en",
                 DeepgramSpeakProviderModel.FluxNataliaRu => "flux-natalia-ru",
                 DeepgramSpeakProviderModel.FluxNaveenEn => "flux-naveen-en",
                 DeepgramSpeakProviderModel.FluxNeringaLt => "flux-neringa-lt",
@@ -1574,12 +2058,15 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxNikhilHi => "flux-nikhil-hi",
                 DeepgramSpeakProviderModel.FluxNikolaiRu => "flux-nikolai-ru",
                 DeepgramSpeakProviderModel.FluxNoelTl => "flux-noel-tl",
+                DeepgramSpeakProviderModel.FluxNoraEn => "flux-nora-en",
                 DeepgramSpeakProviderModel.FluxNozomiJa => "flux-nozomi-ja",
                 DeepgramSpeakProviderModel.FluxOlgaRu => "flux-olga-ru",
+                DeepgramSpeakProviderModel.FluxOmarEn => "flux-omar-en",
                 DeepgramSpeakProviderModel.FluxOskarSv => "flux-oskar-sv",
                 DeepgramSpeakProviderModel.FluxPaigeEn => "flux-paige-en",
                 DeepgramSpeakProviderModel.FluxPallaviHi => "flux-pallavi-hi",
                 DeepgramSpeakProviderModel.FluxPaolaIt => "flux-paola-it",
+                DeepgramSpeakProviderModel.FluxPascalEn => "flux-pascal-en",
                 DeepgramSpeakProviderModel.FluxPatriciaEs => "flux-patricia-es",
                 DeepgramSpeakProviderModel.FluxPavanTe => "flux-pavan-te",
                 DeepgramSpeakProviderModel.FluxPedroPt => "flux-pedro-pt",
@@ -1593,25 +2080,48 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxPratikMr => "flux-pratik-mr",
                 DeepgramSpeakProviderModel.FluxPriyaEn => "flux-priya-en",
                 DeepgramSpeakProviderModel.FluxRafaelEs => "flux-rafael-es",
+                DeepgramSpeakProviderModel.FluxRaffaeleEn => "flux-raffaele-en",
                 DeepgramSpeakProviderModel.FluxRahulHi => "flux-rahul-hi",
+                DeepgramSpeakProviderModel.FluxRajeshEn => "flux-rajesh-en",
                 DeepgramSpeakProviderModel.FluxRajeshHi => "flux-rajesh-hi",
+                DeepgramSpeakProviderModel.FluxRamonEn => "flux-ramon-en",
+                DeepgramSpeakProviderModel.FluxRanjitEn => "flux-ranjit-en",
                 DeepgramSpeakProviderModel.FluxRasmusDa => "flux-rasmus-da",
                 DeepgramSpeakProviderModel.FluxRaviTe => "flux-ravi-te",
+                DeepgramSpeakProviderModel.FluxRayEn => "flux-ray-en",
                 DeepgramSpeakProviderModel.FluxRenatoPt => "flux-renato-pt",
+                DeepgramSpeakProviderModel.FluxReneeEn => "flux-renee-en",
+                DeepgramSpeakProviderModel.FluxRezaEn => "flux-reza-en",
+                DeepgramSpeakProviderModel.FluxRicardoEn => "flux-ricardo-en",
                 DeepgramSpeakProviderModel.FluxRicardoPt => "flux-ricardo-pt",
                 DeepgramSpeakProviderModel.FluxRikkeDa => "flux-rikke-da",
+                DeepgramSpeakProviderModel.FluxRinaEn => "flux-rina-en",
                 DeepgramSpeakProviderModel.FluxRituHi => "flux-ritu-hi",
+                DeepgramSpeakProviderModel.FluxRiyaEn => "flux-riya-en",
                 DeepgramSpeakProviderModel.FluxRizkyId => "flux-rizky-id",
+                DeepgramSpeakProviderModel.FluxRobbieEn => "flux-robbie-en",
                 DeepgramSpeakProviderModel.FluxRobertoPt => "flux-roberto-pt",
+                DeepgramSpeakProviderModel.FluxRobynEn => "flux-robyn-en",
                 DeepgramSpeakProviderModel.FluxRoccoIt => "flux-rocco-it",
                 DeepgramSpeakProviderModel.FluxRodrigoPt => "flux-rodrigo-pt",
+                DeepgramSpeakProviderModel.FluxRohanEn => "flux-rohan-en",
                 DeepgramSpeakProviderModel.FluxRolfDe => "flux-rolf-de",
+                DeepgramSpeakProviderModel.FluxRossEn => "flux-ross-en",
+                DeepgramSpeakProviderModel.FluxRoyaEn => "flux-roya-en",
                 DeepgramSpeakProviderModel.FluxRubenNl => "flux-ruben-nl",
                 DeepgramSpeakProviderModel.FluxRufusEn => "flux-rufus-en",
+                DeepgramSpeakProviderModel.FluxRukundoEn => "flux-rukundo-en",
+                DeepgramSpeakProviderModel.FluxRussEn => "flux-russ-en",
                 DeepgramSpeakProviderModel.FluxSabbirBn => "flux-sabbir-bn",
+                DeepgramSpeakProviderModel.FluxSaimaEn => "flux-saima-en",
+                DeepgramSpeakProviderModel.FluxSandipEn => "flux-sandip-en",
+                DeepgramSpeakProviderModel.FluxSandyEn => "flux-sandy-en",
                 DeepgramSpeakProviderModel.FluxSanneNl => "flux-sanne-nl",
+                DeepgramSpeakProviderModel.FluxSashaEn => "flux-sasha-en",
                 DeepgramSpeakProviderModel.FluxSayakaJa => "flux-sayaka-ja",
                 DeepgramSpeakProviderModel.FluxSeanEn => "flux-sean-en",
+                DeepgramSpeakProviderModel.FluxSelmaEn => "flux-selma-en",
+                DeepgramSpeakProviderModel.FluxSergeiEn => "flux-sergei-en",
                 DeepgramSpeakProviderModel.FluxSerkanTr => "flux-serkan-tr",
                 DeepgramSpeakProviderModel.FluxSharonEn => "flux-sharon-en",
                 DeepgramSpeakProviderModel.FluxShreyaHi => "flux-shreya-hi",
@@ -1620,29 +2130,42 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxSiennaEn => "flux-sienna-en",
                 DeepgramSpeakProviderModel.FluxSigneNo => "flux-signe-no",
                 DeepgramSpeakProviderModel.FluxSiljeNo => "flux-silje-no",
+                DeepgramSpeakProviderModel.FluxSiyaEn => "flux-siya-en",
+                DeepgramSpeakProviderModel.FluxSmritiEn => "flux-smriti-en",
                 DeepgramSpeakProviderModel.FluxSnehaMr => "flux-sneha-mr",
                 DeepgramSpeakProviderModel.FluxSofiaIt => "flux-sofia-it",
                 DeepgramSpeakProviderModel.FluxSolomiyaUk => "flux-solomiya-uk",
                 DeepgramSpeakProviderModel.FluxSonjaDe => "flux-sonja-de",
                 DeepgramSpeakProviderModel.FluxSoojinKo => "flux-soojin-ko",
+                DeepgramSpeakProviderModel.FluxSoraEn => "flux-sora-en",
                 DeepgramSpeakProviderModel.FluxSowmyaTa => "flux-sowmya-ta",
                 DeepgramSpeakProviderModel.FluxSravaniTe => "flux-sravani-te",
                 DeepgramSpeakProviderModel.FluxStefanoIt => "flux-stefano-it",
+                DeepgramSpeakProviderModel.FluxStephEn => "flux-steph-en",
+                DeepgramSpeakProviderModel.FluxSteveEn => "flux-steve-en",
                 DeepgramSpeakProviderModel.FluxSumaiyaBn => "flux-sumaiya-bn",
                 DeepgramSpeakProviderModel.FluxSungminKo => "flux-sungmin-ko",
                 DeepgramSpeakProviderModel.FluxSunitaHi => "flux-sunita-hi",
                 DeepgramSpeakProviderModel.FluxSvenDe => "flux-sven-de",
+                DeepgramSpeakProviderModel.FluxTamaraEn => "flux-tamara-en",
                 DeepgramSpeakProviderModel.FluxTannerEn => "flux-tanner-en",
+                DeepgramSpeakProviderModel.FluxTaraEn => "flux-tara-en",
                 DeepgramSpeakProviderModel.FluxTeemuFi => "flux-teemu-fi",
+                DeepgramSpeakProviderModel.FluxTeganEn => "flux-tegan-en",
                 DeepgramSpeakProviderModel.FluxTeguhId => "flux-teguh-id",
+                DeepgramSpeakProviderModel.FluxTeklaEn => "flux-tekla-en",
+                DeepgramSpeakProviderModel.FluxThandiEn => "flux-thandi-en",
                 DeepgramSpeakProviderModel.FluxThierryFr => "flux-thierry-fr",
+                DeepgramSpeakProviderModel.FluxTiagoEn => "flux-tiago-en",
                 DeepgramSpeakProviderModel.FluxTiborHu => "flux-tibor-hu",
+                DeepgramSpeakProviderModel.FluxTobiEn => "flux-tobi-en",
                 DeepgramSpeakProviderModel.FluxTobiasDe => "flux-tobias-de",
                 DeepgramSpeakProviderModel.FluxTomasEs => "flux-tomas-es",
                 DeepgramSpeakProviderModel.FluxTriinEt => "flux-triin-et",
                 DeepgramSpeakProviderModel.FluxTrishaTl => "flux-trisha-tl",
                 DeepgramSpeakProviderModel.FluxUsmanUr => "flux-usman-ur",
                 DeepgramSpeakProviderModel.FluxValentinaEs => "flux-valentina-es",
+                DeepgramSpeakProviderModel.FluxVanessaEn => "flux-vanessa-en",
                 DeepgramSpeakProviderModel.FluxVedranHr => "flux-vedran-hr",
                 DeepgramSpeakProviderModel.FluxVeerleNl => "flux-veerle-nl",
                 DeepgramSpeakProviderModel.FluxVegardNo => "flux-vegard-no",
@@ -1654,18 +2177,25 @@ namespace Deepgram.Realtime
                 DeepgramSpeakProviderModel.FluxVitoIt => "flux-vito-it",
                 DeepgramSpeakProviderModel.FluxVladimirRu => "flux-vladimir-ru",
                 DeepgramSpeakProviderModel.FluxWadeEn => "flux-wade-en",
+                DeepgramSpeakProviderModel.FluxWarrenEn => "flux-warren-en",
                 DeepgramSpeakProviderModel.FluxWenboZh => "flux-wenbo-zh",
                 DeepgramSpeakProviderModel.FluxWenjingZh => "flux-wenjing-zh",
+                DeepgramSpeakProviderModel.FluxWernerEn => "flux-werner-en",
                 DeepgramSpeakProviderModel.FluxWesEn => "flux-wes-en",
                 DeepgramSpeakProviderModel.FluxWilmaSv => "flux-wilma-sv",
                 DeepgramSpeakProviderModel.FluxYannickDe => "flux-yannick-de",
+                DeepgramSpeakProviderModel.FluxYaredEn => "flux-yared-en",
                 DeepgramSpeakProviderModel.FluxYasmineFr => "flux-yasmine-fr",
                 DeepgramSpeakProviderModel.FluxYawenZh => "flux-yawen-zh",
                 DeepgramSpeakProviderModel.FluxYsabelEs => "flux-ysabel-es",
+                DeepgramSpeakProviderModel.FluxYueEn => "flux-yue-en",
                 DeepgramSpeakProviderModel.FluxYutingZh => "flux-yuting-zh",
                 DeepgramSpeakProviderModel.FluxYvonneNl => "flux-yvonne-nl",
+                DeepgramSpeakProviderModel.FluxZeynepEn => "flux-zeynep-en",
                 DeepgramSpeakProviderModel.FluxZeynepTr => "flux-zeynep-tr",
                 DeepgramSpeakProviderModel.FluxZhenZh => "flux-zhen-zh",
+                DeepgramSpeakProviderModel.FluxZoeEn => "flux-zoe-en",
+                DeepgramSpeakProviderModel.FluxZoranEn => "flux-zoran-en",
                 DeepgramSpeakProviderModel.FluxZuzannaPl => "flux-zuzanna-pl",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -1743,9 +2273,13 @@ namespace Deepgram.Realtime
                 "flux-afsana-bn" => DeepgramSpeakProviderModel.FluxAfsanaBn,
                 "flux-agnese-lv" => DeepgramSpeakProviderModel.FluxAgneseLv,
                 "flux-aina-es" => DeepgramSpeakProviderModel.FluxAinaEs,
+                "flux-aisha-en" => DeepgramSpeakProviderModel.FluxAishaEn,
                 "flux-ajay-hi" => DeepgramSpeakProviderModel.FluxAjayHi,
                 "flux-alexis-en" => DeepgramSpeakProviderModel.FluxAlexisEn,
                 "flux-alfredo-es" => DeepgramSpeakProviderModel.FluxAlfredoEs,
+                "flux-alicia-en" => DeepgramSpeakProviderModel.FluxAliciaEn,
+                "flux-alma-en" => DeepgramSpeakProviderModel.FluxAlmaEn,
+                "flux-ama-en" => DeepgramSpeakProviderModel.FluxAmaEn,
                 "flux-ambreen-ur" => DeepgramSpeakProviderModel.FluxAmbreenUr,
                 "flux-andrei-ru" => DeepgramSpeakProviderModel.FluxAndreiRu,
                 "flux-angela-it" => DeepgramSpeakProviderModel.FluxAngelaIt,
@@ -1754,7 +2288,9 @@ namespace Deepgram.Realtime
                 "flux-arjun-hi" => DeepgramSpeakProviderModel.FluxArjunHi,
                 "flux-arnaud-fr" => DeepgramSpeakProviderModel.FluxArnaudFr,
                 "flux-artur-pt" => DeepgramSpeakProviderModel.FluxArturPt,
+                "flux-aruzhan-en" => DeepgramSpeakProviderModel.FluxAruzhanEn,
                 "flux-axel-sv" => DeepgramSpeakProviderModel.FluxAxelSv,
+                "flux-ayana-en" => DeepgramSpeakProviderModel.FluxAyanaEn,
                 "flux-ayumi-ja" => DeepgramSpeakProviderModel.FluxAyumiJa,
                 "flux-bartosz-pl" => DeepgramSpeakProviderModel.FluxBartoszPl,
                 "flux-bence-hu" => DeepgramSpeakProviderModel.FluxBenceHu,
@@ -1771,6 +2307,7 @@ namespace Deepgram.Realtime
                 "flux-brooke-en" => DeepgramSpeakProviderModel.FluxBrookeEn,
                 "flux-bruce-en" => DeepgramSpeakProviderModel.FluxBruceEn,
                 "flux-bruno-pt" => DeepgramSpeakProviderModel.FluxBrunoPt,
+                "flux-bukola-en" => DeepgramSpeakProviderModel.FluxBukolaEn,
                 "flux-camille-fr" => DeepgramSpeakProviderModel.FluxCamilleFr,
                 "flux-carmen-es" => DeepgramSpeakProviderModel.FluxCarmenEs,
                 "flux-catarina-pt" => DeepgramSpeakProviderModel.FluxCatarinaPt,
@@ -1780,6 +2317,9 @@ namespace Deepgram.Realtime
                 "flux-chiaying-zh" => DeepgramSpeakProviderModel.FluxChiayingZh,
                 "flux-chloe-fr" => DeepgramSpeakProviderModel.FluxChloeFr,
                 "flux-christian-de" => DeepgramSpeakProviderModel.FluxChristianDe,
+                "flux-ciara-en" => DeepgramSpeakProviderModel.FluxCiaraEn,
+                "flux-claire-en" => DeepgramSpeakProviderModel.FluxClaireEn,
+                "flux-clark-en" => DeepgramSpeakProviderModel.FluxClarkEn,
                 "flux-claudia-pt" => DeepgramSpeakProviderModel.FluxClaudiaPt,
                 "flux-cliff-en" => DeepgramSpeakProviderModel.FluxCliffEn,
                 "flux-cole-en" => DeepgramSpeakProviderModel.FluxColeEn,
@@ -1788,21 +2328,33 @@ namespace Deepgram.Realtime
                 "flux-cosmin-ro" => DeepgramSpeakProviderModel.FluxCosminRo,
                 "flux-dalibor-hr" => DeepgramSpeakProviderModel.FluxDaliborHr,
                 "flux-danijela-hr" => DeepgramSpeakProviderModel.FluxDanijelaHr,
+                "flux-dawit-en" => DeepgramSpeakProviderModel.FluxDawitEn,
+                "flux-declan-en" => DeepgramSpeakProviderModel.FluxDeclanEn,
+                "flux-deepa-en" => DeepgramSpeakProviderModel.FluxDeepaEn,
+                "flux-deepak-en" => DeepgramSpeakProviderModel.FluxDeepakEn,
+                "flux-denise-en" => DeepgramSpeakProviderModel.FluxDeniseEn,
+                "flux-dennis-en" => DeepgramSpeakProviderModel.FluxDennisEn,
                 "flux-denys-uk" => DeepgramSpeakProviderModel.FluxDenysUk,
                 "flux-desislava-bg" => DeepgramSpeakProviderModel.FluxDesislavaBg,
+                "flux-devon-en" => DeepgramSpeakProviderModel.FluxDevonEn,
                 "flux-dewi-id" => DeepgramSpeakProviderModel.FluxDewiId,
+                "flux-diane-en" => DeepgramSpeakProviderModel.FluxDianeEn,
                 "flux-dilek-tr" => DeepgramSpeakProviderModel.FluxDilekTr,
                 "flux-dirk-nl" => DeepgramSpeakProviderModel.FluxDirkNl,
                 "flux-divya-hi" => DeepgramSpeakProviderModel.FluxDivyaHi,
                 "flux-domagoj-hr" => DeepgramSpeakProviderModel.FluxDomagojHr,
                 "flux-dominika-sk" => DeepgramSpeakProviderModel.FluxDominikaSk,
                 "flux-donovan-en" => DeepgramSpeakProviderModel.FluxDonovanEn,
+                "flux-douglas-en" => DeepgramSpeakProviderModel.FluxDouglasEn,
                 "flux-drew-en" => DeepgramSpeakProviderModel.FluxDrewEn,
+                "flux-drita-en" => DeepgramSpeakProviderModel.FluxDritaEn,
                 "flux-duvan-es" => DeepgramSpeakProviderModel.FluxDuvanEs,
                 "flux-ecem-tr" => DeepgramSpeakProviderModel.FluxEcemTr,
                 "flux-edgars-lv" => DeepgramSpeakProviderModel.FluxEdgarsLv,
                 "flux-eduardo-es" => DeepgramSpeakProviderModel.FluxEduardoEs,
+                "flux-elijah-en" => DeepgramSpeakProviderModel.FluxElijahEn,
                 "flux-elise-en" => DeepgramSpeakProviderModel.FluxEliseEn,
+                "flux-elmarie-en" => DeepgramSpeakProviderModel.FluxElmarieEn,
                 "flux-emre-tr" => DeepgramSpeakProviderModel.FluxEmreTr,
                 "flux-erlend-no" => DeepgramSpeakProviderModel.FluxErlendNo,
                 "flux-ernesto-es" => DeepgramSpeakProviderModel.FluxErnestoEs,
@@ -1811,32 +2363,45 @@ namespace Deepgram.Realtime
                 "flux-eunji-ko" => DeepgramSpeakProviderModel.FluxEunjiKo,
                 "flux-ewa-pl" => DeepgramSpeakProviderModel.FluxEwaPl,
                 "flux-fajar-id" => DeepgramSpeakProviderModel.FluxFajarId,
+                "flux-farah-en" => DeepgramSpeakProviderModel.FluxFarahEn,
                 "flux-federico-it" => DeepgramSpeakProviderModel.FluxFedericoIt,
                 "flux-fernanda-es" => DeepgramSpeakProviderModel.FluxFernandaEs,
                 "flux-fiorella-es" => DeepgramSpeakProviderModel.FluxFiorellaEs,
                 "flux-fitri-id" => DeepgramSpeakProviderModel.FluxFitriId,
                 "flux-fleur-nl" => DeepgramSpeakProviderModel.FluxFleurNl,
+                "flux-florence-en" => DeepgramSpeakProviderModel.FluxFlorenceEn,
                 "flux-florian-fr" => DeepgramSpeakProviderModel.FluxFlorianFr,
                 "flux-frida-sv" => DeepgramSpeakProviderModel.FluxFridaSv,
                 "flux-gemma-en" => DeepgramSpeakProviderModel.FluxGemmaEn,
                 "flux-gergana-bg" => DeepgramSpeakProviderModel.FluxGerganaBg,
+                "flux-gina-en" => DeepgramSpeakProviderModel.FluxGinaEn,
+                "flux-giorgio-en" => DeepgramSpeakProviderModel.FluxGiorgioEn,
                 "flux-giorgio-it" => DeepgramSpeakProviderModel.FluxGiorgioIt,
                 "flux-gizem-tr" => DeepgramSpeakProviderModel.FluxGizemTr,
                 "flux-goda-lt" => DeepgramSpeakProviderModel.FluxGodaLt,
                 "flux-gokul-ta" => DeepgramSpeakProviderModel.FluxGokulTa,
                 "flux-gregor-sl" => DeepgramSpeakProviderModel.FluxGregorSl,
+                "flux-gunel-en" => DeepgramSpeakProviderModel.FluxGunelEn,
                 "flux-gustavo-es" => DeepgramSpeakProviderModel.FluxGustavoEs,
+                "flux-hal-en" => DeepgramSpeakProviderModel.FluxHalEn,
                 "flux-haley-en" => DeepgramSpeakProviderModel.FluxHaleyEn,
                 "flux-hannah-en" => DeepgramSpeakProviderModel.FluxHannahEn,
+                "flux-hao-en" => DeepgramSpeakProviderModel.FluxHaoEn,
                 "flux-haoran-zh" => DeepgramSpeakProviderModel.FluxHaoranZh,
+                "flux-harpreet-en" => DeepgramSpeakProviderModel.FluxHarpreetEn,
+                "flux-harriet-en" => DeepgramSpeakProviderModel.FluxHarrietEn,
                 "flux-hayato-ja" => DeepgramSpeakProviderModel.FluxHayatoJa,
                 "flux-haziq-ms" => DeepgramSpeakProviderModel.FluxHaziqMs,
                 "flux-heather-en" => DeepgramSpeakProviderModel.FluxHeatherEn,
+                "flux-hendrik-en" => DeepgramSpeakProviderModel.FluxHendrikEn,
                 "flux-hetal-gu" => DeepgramSpeakProviderModel.FluxHetalGu,
+                "flux-hoa-en" => DeepgramSpeakProviderModel.FluxHoaEn,
                 "flux-hoa-vi" => DeepgramSpeakProviderModel.FluxHoaVi,
+                "flux-holly-en" => DeepgramSpeakProviderModel.FluxHollyEn,
                 "flux-hugo-pt" => DeepgramSpeakProviderModel.FluxHugoPt,
                 "flux-hyunwoo-ko" => DeepgramSpeakProviderModel.FluxHyunwooKo,
                 "flux-ida-no" => DeepgramSpeakProviderModel.FluxIdaNo,
+                "flux-ingrid-en" => DeepgramSpeakProviderModel.FluxIngridEn,
                 "flux-ioana-ro" => DeepgramSpeakProviderModel.FluxIoanaRo,
                 "flux-irene-nl" => DeepgramSpeakProviderModel.FluxIreneNl,
                 "flux-ishrat-bn" => DeepgramSpeakProviderModel.FluxIshratBn,
@@ -1844,13 +2409,17 @@ namespace Deepgram.Realtime
                 "flux-jack-en" => DeepgramSpeakProviderModel.FluxJackEn,
                 "flux-jaime-es" => DeepgramSpeakProviderModel.FluxJaimeEs,
                 "flux-jakub-cs" => DeepgramSpeakProviderModel.FluxJakubCs,
+                "flux-jamila-en" => DeepgramSpeakProviderModel.FluxJamilaEn,
                 "flux-janine-de" => DeepgramSpeakProviderModel.FluxJanineDe,
                 "flux-jasna-hr" => DeepgramSpeakProviderModel.FluxJasnaHr,
                 "flux-jerome-tl" => DeepgramSpeakProviderModel.FluxJeromeTl,
+                "flux-jess-en" => DeepgramSpeakProviderModel.FluxJessEn,
                 "flux-jian-zh" => DeepgramSpeakProviderModel.FluxJianZh,
+                "flux-jiayi-en" => DeepgramSpeakProviderModel.FluxJiayiEn,
                 "flux-jie-zh" => DeepgramSpeakProviderModel.FluxJieZh,
                 "flux-jignesh-gu" => DeepgramSpeakProviderModel.FluxJigneshGu,
                 "flux-jomar-tl" => DeepgramSpeakProviderModel.FluxJomarTl,
+                "flux-jordan-en" => DeepgramSpeakProviderModel.FluxJordanEn,
                 "flux-jordi-ca" => DeepgramSpeakProviderModel.FluxJordiCa,
                 "flux-josipa-hr" => DeepgramSpeakProviderModel.FluxJosipaHr,
                 "flux-judit-ca" => DeepgramSpeakProviderModel.FluxJuditCa,
@@ -1860,31 +2429,46 @@ namespace Deepgram.Realtime
                 "flux-jyoti-hi" => DeepgramSpeakProviderModel.FluxJyotiHi,
                 "flux-kacper-pl" => DeepgramSpeakProviderModel.FluxKacperPl,
                 "flux-kai-en" => DeepgramSpeakProviderModel.FluxKaiEn,
+                "flux-kamran-en" => DeepgramSpeakProviderModel.FluxKamranEn,
+                "flux-karim-en" => DeepgramSpeakProviderModel.FluxKarimEn,
                 "flux-katja-sl" => DeepgramSpeakProviderModel.FluxKatjaSl,
+                "flux-katya-en" => DeepgramSpeakProviderModel.FluxKatyaEn,
                 "flux-kavya-ta" => DeepgramSpeakProviderModel.FluxKavyaTa,
                 "flux-kelsey-en" => DeepgramSpeakProviderModel.FluxKelseyEn,
                 "flux-kinga-hu" => DeepgramSpeakProviderModel.FluxKingaHu,
                 "flux-kirill-ru" => DeepgramSpeakProviderModel.FluxKirillRu,
                 "flux-kirsi-fi" => DeepgramSpeakProviderModel.FluxKirsiFi,
                 "flux-kit-en" => DeepgramSpeakProviderModel.FluxKitEn,
+                "flux-klara-en" => DeepgramSpeakProviderModel.FluxKlaraEn,
+                "flux-kofi-en" => DeepgramSpeakProviderModel.FluxKofiEn,
                 "flux-konrad-pl" => DeepgramSpeakProviderModel.FluxKonradPl,
                 "flux-kostas-el" => DeepgramSpeakProviderModel.FluxKostasEl,
+                "flux-krista-en" => DeepgramSpeakProviderModel.FluxKristaEn,
                 "flux-kuanyu-zh" => DeepgramSpeakProviderModel.FluxKuanyuZh,
                 "flux-leandro-pt" => DeepgramSpeakProviderModel.FluxLeandroPt,
+                "flux-leon-en" => DeepgramSpeakProviderModel.FluxLeonEn,
                 "flux-leonie-de" => DeepgramSpeakProviderModel.FluxLeonieDe,
+                "flux-levan-en" => DeepgramSpeakProviderModel.FluxLevanEn,
                 "flux-liezel-tl" => DeepgramSpeakProviderModel.FluxLiezelTl,
                 "flux-lijuan-zh" => DeepgramSpeakProviderModel.FluxLijuanZh,
+                "flux-lorena-en" => DeepgramSpeakProviderModel.FluxLorenaEn,
                 "flux-lotte-nl" => DeepgramSpeakProviderModel.FluxLotteNl,
+                "flux-lucie-en" => DeepgramSpeakProviderModel.FluxLucieEn,
                 "flux-ludvig-sv" => DeepgramSpeakProviderModel.FluxLudvigSv,
+                "flux-luke-en" => DeepgramSpeakProviderModel.FluxLukeEn,
                 "flux-luuk-nl" => DeepgramSpeakProviderModel.FluxLuukNl,
+                "flux-madhura-en" => DeepgramSpeakProviderModel.FluxMadhuraEn,
                 "flux-maeve-en" => DeepgramSpeakProviderModel.FluxMaeveEn,
                 "flux-magdalena-de" => DeepgramSpeakProviderModel.FluxMagdalenaDe,
+                "flux-malalai-en" => DeepgramSpeakProviderModel.FluxMalalaiEn,
                 "flux-mamun-bn" => DeepgramSpeakProviderModel.FluxMamunBn,
                 "flux-manjunath-kn" => DeepgramSpeakProviderModel.FluxManjunathKn,
                 "flux-manlok-zh" => DeepgramSpeakProviderModel.FluxManlokZh,
+                "flux-manzi-en" => DeepgramSpeakProviderModel.FluxManziEn,
                 "flux-marcelo-en" => DeepgramSpeakProviderModel.FluxMarceloEn,
                 "flux-marcia-pt" => DeepgramSpeakProviderModel.FluxMarciaPt,
                 "flux-marcus-en" => DeepgramSpeakProviderModel.FluxMarcusEn,
+                "flux-margaret-en" => DeepgramSpeakProviderModel.FluxMargaretEn,
                 "flux-mariana-pt" => DeepgramSpeakProviderModel.FluxMarianaPt,
                 "flux-marta-pt" => DeepgramSpeakProviderModel.FluxMartaPt,
                 "flux-martin-es" => DeepgramSpeakProviderModel.FluxMartinEs,
@@ -1893,19 +2477,25 @@ namespace Deepgram.Realtime
                 "flux-matteo-it" => DeepgramSpeakProviderModel.FluxMatteoIt,
                 "flux-mauricio-es" => DeepgramSpeakProviderModel.FluxMauricioEs,
                 "flux-maxim-ru" => DeepgramSpeakProviderModel.FluxMaximRu,
+                "flux-maya-en" => DeepgramSpeakProviderModel.FluxMayaEn,
+                "flux-mbali-en" => DeepgramSpeakProviderModel.FluxMbaliEn,
                 "flux-meena-en" => DeepgramSpeakProviderModel.FluxMeenaEn,
                 "flux-meghan-en" => DeepgramSpeakProviderModel.FluxMeghanEn,
                 "flux-mehmet-tr" => DeepgramSpeakProviderModel.FluxMehmetTr,
                 "flux-miguel-pt" => DeepgramSpeakProviderModel.FluxMiguelPt,
                 "flux-mihaela-hr" => DeepgramSpeakProviderModel.FluxMihaelaHr,
+                "flux-mikel-en" => DeepgramSpeakProviderModel.FluxMikelEn,
                 "flux-mikhail-ru" => DeepgramSpeakProviderModel.FluxMikhailRu,
                 "flux-mikyung-ko" => DeepgramSpeakProviderModel.FluxMikyungKo,
                 "flux-miles-en" => DeepgramSpeakProviderModel.FluxMilesEn,
                 "flux-minh-vi" => DeepgramSpeakProviderModel.FluxMinhVi,
                 "flux-minjun-ko" => DeepgramSpeakProviderModel.FluxMinjunKo,
+                "flux-modou-en" => DeepgramSpeakProviderModel.FluxModouEn,
                 "flux-monique-nl" => DeepgramSpeakProviderModel.FluxMoniqueNl,
                 "flux-moritz-de" => DeepgramSpeakProviderModel.FluxMoritzDe,
                 "flux-nadine-de" => DeepgramSpeakProviderModel.FluxNadineDe,
+                "flux-nandini-en" => DeepgramSpeakProviderModel.FluxNandiniEn,
+                "flux-nasreen-en" => DeepgramSpeakProviderModel.FluxNasreenEn,
                 "flux-natalia-ru" => DeepgramSpeakProviderModel.FluxNataliaRu,
                 "flux-naveen-en" => DeepgramSpeakProviderModel.FluxNaveenEn,
                 "flux-neringa-lt" => DeepgramSpeakProviderModel.FluxNeringaLt,
@@ -1913,12 +2503,15 @@ namespace Deepgram.Realtime
                 "flux-nikhil-hi" => DeepgramSpeakProviderModel.FluxNikhilHi,
                 "flux-nikolai-ru" => DeepgramSpeakProviderModel.FluxNikolaiRu,
                 "flux-noel-tl" => DeepgramSpeakProviderModel.FluxNoelTl,
+                "flux-nora-en" => DeepgramSpeakProviderModel.FluxNoraEn,
                 "flux-nozomi-ja" => DeepgramSpeakProviderModel.FluxNozomiJa,
                 "flux-olga-ru" => DeepgramSpeakProviderModel.FluxOlgaRu,
+                "flux-omar-en" => DeepgramSpeakProviderModel.FluxOmarEn,
                 "flux-oskar-sv" => DeepgramSpeakProviderModel.FluxOskarSv,
                 "flux-paige-en" => DeepgramSpeakProviderModel.FluxPaigeEn,
                 "flux-pallavi-hi" => DeepgramSpeakProviderModel.FluxPallaviHi,
                 "flux-paola-it" => DeepgramSpeakProviderModel.FluxPaolaIt,
+                "flux-pascal-en" => DeepgramSpeakProviderModel.FluxPascalEn,
                 "flux-patricia-es" => DeepgramSpeakProviderModel.FluxPatriciaEs,
                 "flux-pavan-te" => DeepgramSpeakProviderModel.FluxPavanTe,
                 "flux-pedro-pt" => DeepgramSpeakProviderModel.FluxPedroPt,
@@ -1932,25 +2525,48 @@ namespace Deepgram.Realtime
                 "flux-pratik-mr" => DeepgramSpeakProviderModel.FluxPratikMr,
                 "flux-priya-en" => DeepgramSpeakProviderModel.FluxPriyaEn,
                 "flux-rafael-es" => DeepgramSpeakProviderModel.FluxRafaelEs,
+                "flux-raffaele-en" => DeepgramSpeakProviderModel.FluxRaffaeleEn,
                 "flux-rahul-hi" => DeepgramSpeakProviderModel.FluxRahulHi,
+                "flux-rajesh-en" => DeepgramSpeakProviderModel.FluxRajeshEn,
                 "flux-rajesh-hi" => DeepgramSpeakProviderModel.FluxRajeshHi,
+                "flux-ramon-en" => DeepgramSpeakProviderModel.FluxRamonEn,
+                "flux-ranjit-en" => DeepgramSpeakProviderModel.FluxRanjitEn,
                 "flux-rasmus-da" => DeepgramSpeakProviderModel.FluxRasmusDa,
                 "flux-ravi-te" => DeepgramSpeakProviderModel.FluxRaviTe,
+                "flux-ray-en" => DeepgramSpeakProviderModel.FluxRayEn,
                 "flux-renato-pt" => DeepgramSpeakProviderModel.FluxRenatoPt,
+                "flux-renee-en" => DeepgramSpeakProviderModel.FluxReneeEn,
+                "flux-reza-en" => DeepgramSpeakProviderModel.FluxRezaEn,
+                "flux-ricardo-en" => DeepgramSpeakProviderModel.FluxRicardoEn,
                 "flux-ricardo-pt" => DeepgramSpeakProviderModel.FluxRicardoPt,
                 "flux-rikke-da" => DeepgramSpeakProviderModel.FluxRikkeDa,
+                "flux-rina-en" => DeepgramSpeakProviderModel.FluxRinaEn,
                 "flux-ritu-hi" => DeepgramSpeakProviderModel.FluxRituHi,
+                "flux-riya-en" => DeepgramSpeakProviderModel.FluxRiyaEn,
                 "flux-rizky-id" => DeepgramSpeakProviderModel.FluxRizkyId,
+                "flux-robbie-en" => DeepgramSpeakProviderModel.FluxRobbieEn,
                 "flux-roberto-pt" => DeepgramSpeakProviderModel.FluxRobertoPt,
+                "flux-robyn-en" => DeepgramSpeakProviderModel.FluxRobynEn,
                 "flux-rocco-it" => DeepgramSpeakProviderModel.FluxRoccoIt,
                 "flux-rodrigo-pt" => DeepgramSpeakProviderModel.FluxRodrigoPt,
+                "flux-rohan-en" => DeepgramSpeakProviderModel.FluxRohanEn,
                 "flux-rolf-de" => DeepgramSpeakProviderModel.FluxRolfDe,
+                "flux-ross-en" => DeepgramSpeakProviderModel.FluxRossEn,
+                "flux-roya-en" => DeepgramSpeakProviderModel.FluxRoyaEn,
                 "flux-ruben-nl" => DeepgramSpeakProviderModel.FluxRubenNl,
                 "flux-rufus-en" => DeepgramSpeakProviderModel.FluxRufusEn,
+                "flux-rukundo-en" => DeepgramSpeakProviderModel.FluxRukundoEn,
+                "flux-russ-en" => DeepgramSpeakProviderModel.FluxRussEn,
                 "flux-sabbir-bn" => DeepgramSpeakProviderModel.FluxSabbirBn,
+                "flux-saima-en" => DeepgramSpeakProviderModel.FluxSaimaEn,
+                "flux-sandip-en" => DeepgramSpeakProviderModel.FluxSandipEn,
+                "flux-sandy-en" => DeepgramSpeakProviderModel.FluxSandyEn,
                 "flux-sanne-nl" => DeepgramSpeakProviderModel.FluxSanneNl,
+                "flux-sasha-en" => DeepgramSpeakProviderModel.FluxSashaEn,
                 "flux-sayaka-ja" => DeepgramSpeakProviderModel.FluxSayakaJa,
                 "flux-sean-en" => DeepgramSpeakProviderModel.FluxSeanEn,
+                "flux-selma-en" => DeepgramSpeakProviderModel.FluxSelmaEn,
+                "flux-sergei-en" => DeepgramSpeakProviderModel.FluxSergeiEn,
                 "flux-serkan-tr" => DeepgramSpeakProviderModel.FluxSerkanTr,
                 "flux-sharon-en" => DeepgramSpeakProviderModel.FluxSharonEn,
                 "flux-shreya-hi" => DeepgramSpeakProviderModel.FluxShreyaHi,
@@ -1959,29 +2575,42 @@ namespace Deepgram.Realtime
                 "flux-sienna-en" => DeepgramSpeakProviderModel.FluxSiennaEn,
                 "flux-signe-no" => DeepgramSpeakProviderModel.FluxSigneNo,
                 "flux-silje-no" => DeepgramSpeakProviderModel.FluxSiljeNo,
+                "flux-siya-en" => DeepgramSpeakProviderModel.FluxSiyaEn,
+                "flux-smriti-en" => DeepgramSpeakProviderModel.FluxSmritiEn,
                 "flux-sneha-mr" => DeepgramSpeakProviderModel.FluxSnehaMr,
                 "flux-sofia-it" => DeepgramSpeakProviderModel.FluxSofiaIt,
                 "flux-solomiya-uk" => DeepgramSpeakProviderModel.FluxSolomiyaUk,
                 "flux-sonja-de" => DeepgramSpeakProviderModel.FluxSonjaDe,
                 "flux-soojin-ko" => DeepgramSpeakProviderModel.FluxSoojinKo,
+                "flux-sora-en" => DeepgramSpeakProviderModel.FluxSoraEn,
                 "flux-sowmya-ta" => DeepgramSpeakProviderModel.FluxSowmyaTa,
                 "flux-sravani-te" => DeepgramSpeakProviderModel.FluxSravaniTe,
                 "flux-stefano-it" => DeepgramSpeakProviderModel.FluxStefanoIt,
+                "flux-steph-en" => DeepgramSpeakProviderModel.FluxStephEn,
+                "flux-steve-en" => DeepgramSpeakProviderModel.FluxSteveEn,
                 "flux-sumaiya-bn" => DeepgramSpeakProviderModel.FluxSumaiyaBn,
                 "flux-sungmin-ko" => DeepgramSpeakProviderModel.FluxSungminKo,
                 "flux-sunita-hi" => DeepgramSpeakProviderModel.FluxSunitaHi,
                 "flux-sven-de" => DeepgramSpeakProviderModel.FluxSvenDe,
+                "flux-tamara-en" => DeepgramSpeakProviderModel.FluxTamaraEn,
                 "flux-tanner-en" => DeepgramSpeakProviderModel.FluxTannerEn,
+                "flux-tara-en" => DeepgramSpeakProviderModel.FluxTaraEn,
                 "flux-teemu-fi" => DeepgramSpeakProviderModel.FluxTeemuFi,
+                "flux-tegan-en" => DeepgramSpeakProviderModel.FluxTeganEn,
                 "flux-teguh-id" => DeepgramSpeakProviderModel.FluxTeguhId,
+                "flux-tekla-en" => DeepgramSpeakProviderModel.FluxTeklaEn,
+                "flux-thandi-en" => DeepgramSpeakProviderModel.FluxThandiEn,
                 "flux-thierry-fr" => DeepgramSpeakProviderModel.FluxThierryFr,
+                "flux-tiago-en" => DeepgramSpeakProviderModel.FluxTiagoEn,
                 "flux-tibor-hu" => DeepgramSpeakProviderModel.FluxTiborHu,
+                "flux-tobi-en" => DeepgramSpeakProviderModel.FluxTobiEn,
                 "flux-tobias-de" => DeepgramSpeakProviderModel.FluxTobiasDe,
                 "flux-tomas-es" => DeepgramSpeakProviderModel.FluxTomasEs,
                 "flux-triin-et" => DeepgramSpeakProviderModel.FluxTriinEt,
                 "flux-trisha-tl" => DeepgramSpeakProviderModel.FluxTrishaTl,
                 "flux-usman-ur" => DeepgramSpeakProviderModel.FluxUsmanUr,
                 "flux-valentina-es" => DeepgramSpeakProviderModel.FluxValentinaEs,
+                "flux-vanessa-en" => DeepgramSpeakProviderModel.FluxVanessaEn,
                 "flux-vedran-hr" => DeepgramSpeakProviderModel.FluxVedranHr,
                 "flux-veerle-nl" => DeepgramSpeakProviderModel.FluxVeerleNl,
                 "flux-vegard-no" => DeepgramSpeakProviderModel.FluxVegardNo,
@@ -1993,18 +2622,25 @@ namespace Deepgram.Realtime
                 "flux-vito-it" => DeepgramSpeakProviderModel.FluxVitoIt,
                 "flux-vladimir-ru" => DeepgramSpeakProviderModel.FluxVladimirRu,
                 "flux-wade-en" => DeepgramSpeakProviderModel.FluxWadeEn,
+                "flux-warren-en" => DeepgramSpeakProviderModel.FluxWarrenEn,
                 "flux-wenbo-zh" => DeepgramSpeakProviderModel.FluxWenboZh,
                 "flux-wenjing-zh" => DeepgramSpeakProviderModel.FluxWenjingZh,
+                "flux-werner-en" => DeepgramSpeakProviderModel.FluxWernerEn,
                 "flux-wes-en" => DeepgramSpeakProviderModel.FluxWesEn,
                 "flux-wilma-sv" => DeepgramSpeakProviderModel.FluxWilmaSv,
                 "flux-yannick-de" => DeepgramSpeakProviderModel.FluxYannickDe,
+                "flux-yared-en" => DeepgramSpeakProviderModel.FluxYaredEn,
                 "flux-yasmine-fr" => DeepgramSpeakProviderModel.FluxYasmineFr,
                 "flux-yawen-zh" => DeepgramSpeakProviderModel.FluxYawenZh,
                 "flux-ysabel-es" => DeepgramSpeakProviderModel.FluxYsabelEs,
+                "flux-yue-en" => DeepgramSpeakProviderModel.FluxYueEn,
                 "flux-yuting-zh" => DeepgramSpeakProviderModel.FluxYutingZh,
                 "flux-yvonne-nl" => DeepgramSpeakProviderModel.FluxYvonneNl,
+                "flux-zeynep-en" => DeepgramSpeakProviderModel.FluxZeynepEn,
                 "flux-zeynep-tr" => DeepgramSpeakProviderModel.FluxZeynepTr,
                 "flux-zhen-zh" => DeepgramSpeakProviderModel.FluxZhenZh,
+                "flux-zoe-en" => DeepgramSpeakProviderModel.FluxZoeEn,
+                "flux-zoran-en" => DeepgramSpeakProviderModel.FluxZoranEn,
                 "flux-zuzanna-pl" => DeepgramSpeakProviderModel.FluxZuzannaPl,
                 _ => null,
             };
