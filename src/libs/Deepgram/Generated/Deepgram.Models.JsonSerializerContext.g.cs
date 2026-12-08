@@ -14,21 +14,29 @@ namespace Deepgram
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf0Id), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsOneOf0Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems0))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItems2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant1Provider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsVariant1Provider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf1Id), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsOneOf1Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf2Id), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsOneOf2Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf3Id), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsOneOf3Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems3))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems4))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf6Id), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsOneOf6Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItems2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant2Provider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsVariant2Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant3Provider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsVariant3Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant4Provider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsVariant4Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant5Provider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsVariant5Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant6Provider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsVariant6Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant7Provider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsVariant7Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1Response))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Deepgram.AgentThinkModelsV1ResponseModelsItems>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.ErrorResponseTextError))]
@@ -48,12 +56,20 @@ namespace Deepgram
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.GetModelV1ResponseOneOf1Metadata))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.GetModelV1Response1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.GetModelV1Response), TypeInfoPropertyName = "GetModelV1Response2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf0Id?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsOneOf0Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf1Id?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsOneOf1Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf2Id?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsOneOf2Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf3Id?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsOneOf3Id2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf6Id?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsOneOf6Id2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItems2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant1Provider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsVariant1Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant2Provider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsVariant2Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant3Provider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsVariant3Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant4Provider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsVariant4Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant5Provider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsVariant5Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant6Provider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsVariant6Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant7Provider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsVariant7Provider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider?), TypeInfoPropertyName = "NullableAgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.ErrorResponse?), TypeInfoPropertyName = "NullableErrorResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
@@ -134,79 +150,191 @@ namespace Deepgram
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf0Id)
+                    typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf0Id?)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId?)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf1Id)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf1Id?)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId?)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf2Id)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf2Id?)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId?)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf3Id)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf3Id?)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId?)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf6Id)
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId)
 
-                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf6Id?);
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant1Provider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant1Provider?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant2Provider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant2Provider?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant3Provider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant3Provider?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant4Provider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant4Provider?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant5Provider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant5Provider?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant6Provider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant6Provider?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant7Provider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant7Provider?)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider)
+
+                    || typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf0Id))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf0IdJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiIdJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf0Id?))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiId?))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf0IdNullableJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingOpenAiIdNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf1Id))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf1IdJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicIdJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf1Id?))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicId?))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf1IdNullableJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingAnthropicIdNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf2Id))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf2IdJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleIdJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf2Id?))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleId?))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf2IdNullableJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGoogleIdNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf3Id))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf3IdJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqIdJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf3Id?))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqId?))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf3IdNullableJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingGroqIdNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf6Id))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf6IdJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramIdJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf6Id?))
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramId?))
                 {
-                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf6IdNullableJsonConverter();
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorMappingDeepgramIdNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant1Provider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant1ProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant1Provider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant1ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant2Provider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant2ProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant2Provider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant2ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant3Provider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant3ProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant3Provider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant3ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant4Provider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant4ProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant4Provider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant4ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant5Provider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant5ProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant5Provider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant5ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant6Provider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant6ProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant6Provider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant6ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant7Provider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant7ProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsVariant7Provider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsVariant7ProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProvider?))
+                {
+                    return new global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsDiscriminatorProviderNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
