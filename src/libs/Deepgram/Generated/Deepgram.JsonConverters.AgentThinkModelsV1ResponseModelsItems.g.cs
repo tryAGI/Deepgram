@@ -47,6 +47,14 @@ namespace Deepgram.JsonConverters
             if (__jsonProps.Contains("id")) __score4++;
             if (__jsonProps.Contains("name")) __score4++;
             if (__jsonProps.Contains("provider")) __score4++;
+            var __score5 = 0;
+            if (__jsonProps.Contains("id")) __score5++;
+            if (__jsonProps.Contains("name")) __score5++;
+            if (__jsonProps.Contains("provider")) __score5++;
+            var __score6 = 0;
+            if (__jsonProps.Contains("id")) __score6++;
+            if (__jsonProps.Contains("name")) __score6++;
+            if (__jsonProps.Contains("provider")) __score6++;
             var __bestScore = 0;
             var __bestIndex = -1;
             if (__score0 > __bestScore) { __bestScore = __score0; __bestIndex = 0; }
@@ -54,12 +62,16 @@ namespace Deepgram.JsonConverters
             if (__score2 > __bestScore) { __bestScore = __score2; __bestIndex = 2; }
             if (__score3 > __bestScore) { __bestScore = __score3; __bestIndex = 3; }
             if (__score4 > __bestScore) { __bestScore = __score4; __bestIndex = 4; }
+            if (__score5 > __bestScore) { __bestScore = __score5; __bestIndex = 5; }
+            if (__score6 > __bestScore) { __bestScore = __score6; __bestIndex = 6; }
 
             global::Deepgram.AgentThinkModelsV1ResponseModelsItems0? agentThinkModelsV1ResponseModelsItems0 = default;
             global::Deepgram.AgentThinkModelsV1ResponseModelsItems1? agentThinkModelsV1ResponseModelsItems1 = default;
             global::Deepgram.AgentThinkModelsV1ResponseModelsItems2? agentThinkModelsV1ResponseModelsItems2 = default;
             global::Deepgram.AgentThinkModelsV1ResponseModelsItems3? agentThinkModelsV1ResponseModelsItems3 = default;
             global::Deepgram.AgentThinkModelsV1ResponseModelsItems4? agentThinkModelsV1ResponseModelsItems4 = default;
+            global::Deepgram.AgentThinkModelsV1ResponseModelsItems5? agentThinkModelsV1ResponseModelsItems5 = default;
+            global::Deepgram.AgentThinkModelsV1ResponseModelsItems6? agentThinkModelsV1ResponseModelsItems6 = default;
             if (__bestIndex >= 0)
             {
                 if (__bestIndex == 0)
@@ -157,9 +169,47 @@ namespace Deepgram.JsonConverters
                         // Legacy enum converters signal an incompatible JSON token with this exception.
                     }
                 }
+                else if (__bestIndex == 5)
+                {
+                    try
+                    {
+                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems5> ??
+                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5).Name}");
+                        agentThinkModelsV1ResponseModelsItems5 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                    }
+                    catch (global::System.Text.Json.JsonException)
+                    {
+                    }
+                    catch (global::System.InvalidOperationException)
+                    {
+                    }
+                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                    {
+                        // Legacy enum converters signal an incompatible JSON token with this exception.
+                    }
+                }
+                else if (__bestIndex == 6)
+                {
+                    try
+                    {
+                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems6> ??
+                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6).Name}");
+                        agentThinkModelsV1ResponseModelsItems6 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                    }
+                    catch (global::System.Text.Json.JsonException)
+                    {
+                    }
+                    catch (global::System.InvalidOperationException)
+                    {
+                    }
+                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                    {
+                        // Legacy enum converters signal an incompatible JSON token with this exception.
+                    }
+                }
             }
 
-            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null)
+            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null && agentThinkModelsV1ResponseModelsItems5 == null && agentThinkModelsV1ResponseModelsItems6 == null)
             {
                 try
                 {
@@ -180,7 +230,7 @@ namespace Deepgram.JsonConverters
                 }
             }
 
-            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null)
+            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null && agentThinkModelsV1ResponseModelsItems5 == null && agentThinkModelsV1ResponseModelsItems6 == null)
             {
                 try
                 {
@@ -201,7 +251,7 @@ namespace Deepgram.JsonConverters
                 }
             }
 
-            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null)
+            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null && agentThinkModelsV1ResponseModelsItems5 == null && agentThinkModelsV1ResponseModelsItems6 == null)
             {
                 try
                 {
@@ -222,7 +272,7 @@ namespace Deepgram.JsonConverters
                 }
             }
 
-            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null)
+            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null && agentThinkModelsV1ResponseModelsItems5 == null && agentThinkModelsV1ResponseModelsItems6 == null)
             {
                 try
                 {
@@ -243,7 +293,7 @@ namespace Deepgram.JsonConverters
                 }
             }
 
-            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null)
+            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null && agentThinkModelsV1ResponseModelsItems5 == null && agentThinkModelsV1ResponseModelsItems6 == null)
             {
                 try
                 {
@@ -251,6 +301,48 @@ namespace Deepgram.JsonConverters
                     var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems4), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems4> ??
                                    throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems4).Name}");
                     agentThinkModelsV1ResponseModelsItems4 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                }
+                catch (global::System.Text.Json.JsonException)
+                {
+                }
+                catch (global::System.InvalidOperationException)
+                {
+                }
+                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                {
+                    // Legacy enum converters signal an incompatible JSON token with this exception.
+                }
+            }
+
+            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null && agentThinkModelsV1ResponseModelsItems5 == null && agentThinkModelsV1ResponseModelsItems6 == null)
+            {
+                try
+                {
+
+                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems5> ??
+                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5).Name}");
+                    agentThinkModelsV1ResponseModelsItems5 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                }
+                catch (global::System.Text.Json.JsonException)
+                {
+                }
+                catch (global::System.InvalidOperationException)
+                {
+                }
+                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                {
+                    // Legacy enum converters signal an incompatible JSON token with this exception.
+                }
+            }
+
+            if (agentThinkModelsV1ResponseModelsItems0 == null && agentThinkModelsV1ResponseModelsItems1 == null && agentThinkModelsV1ResponseModelsItems2 == null && agentThinkModelsV1ResponseModelsItems3 == null && agentThinkModelsV1ResponseModelsItems4 == null && agentThinkModelsV1ResponseModelsItems5 == null && agentThinkModelsV1ResponseModelsItems6 == null)
+            {
+                try
+                {
+
+                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems6> ??
+                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6).Name}");
+                    agentThinkModelsV1ResponseModelsItems6 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
                 }
                 catch (global::System.Text.Json.JsonException)
                 {
@@ -273,7 +365,11 @@ namespace Deepgram.JsonConverters
 
                 agentThinkModelsV1ResponseModelsItems3,
 
-                agentThinkModelsV1ResponseModelsItems4
+                agentThinkModelsV1ResponseModelsItems4,
+
+                agentThinkModelsV1ResponseModelsItems5,
+
+                agentThinkModelsV1ResponseModelsItems6
                 );
 
             return __value;
@@ -317,6 +413,18 @@ namespace Deepgram.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems4), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems4?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems4).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickAgentThinkModelsV1ResponseModelsItems4(), typeInfo);
+            }
+            else if (value.IsAgentThinkModelsV1ResponseModelsItems5)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems5?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickAgentThinkModelsV1ResponseModelsItems5(), typeInfo);
+            }
+            else if (value.IsAgentThinkModelsV1ResponseModelsItems6)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Deepgram.AgentThinkModelsV1ResponseModelsItems6?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickAgentThinkModelsV1ResponseModelsItems6(), typeInfo);
             }
         }
     }
