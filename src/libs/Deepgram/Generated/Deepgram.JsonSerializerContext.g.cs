@@ -27,6 +27,10 @@ namespace Deepgram
 
             typeof(global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf3IdNullableJsonConverter),
 
+            typeof(global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf6IdJsonConverter),
+
+            typeof(global::Deepgram.JsonConverters.AgentThinkModelsV1ResponseModelsItemsOneOf6IdNullableJsonConverter),
+
             typeof(global::Deepgram.JsonConverters.V1ListenPostParametersCallbackMethodJsonConverter),
 
             typeof(global::Deepgram.JsonConverters.V1ListenPostParametersCallbackMethodNullableJsonConverter),
@@ -388,6 +392,9 @@ namespace Deepgram
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf3Id), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsOneOf3Id2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItemsOneOf6Id), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItemsOneOf6Id2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems6))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1ResponseModelsItems), TypeInfoPropertyName = "AgentThinkModelsV1ResponseModelsItems2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Deepgram.AgentThinkModelsV1Response))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Deepgram.AgentThinkModelsV1ResponseModelsItems>))]
