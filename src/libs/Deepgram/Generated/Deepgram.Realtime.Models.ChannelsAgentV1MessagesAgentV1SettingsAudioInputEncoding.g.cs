@@ -16,22 +16,6 @@ namespace Deepgram.Realtime
         /// <summary>
         ///
         /// </summary>
-        AmrNb,
-        /// <summary>
-        ///
-        /// </summary>
-        AmrWb,
-        /// <summary>
-        ///
-        /// </summary>
-        Flac,
-        /// <summary>
-        ///
-        /// </summary>
-        G729,
-        /// <summary>
-        ///
-        /// </summary>
         Linear16,
         /// <summary>
         ///
@@ -41,18 +25,6 @@ namespace Deepgram.Realtime
         ///
         /// </summary>
         Mulaw,
-        /// <summary>
-        ///
-        /// </summary>
-        OggOpus,
-        /// <summary>
-        ///
-        /// </summary>
-        Opus,
-        /// <summary>
-        ///
-        /// </summary>
-        Speex,
     }
 
     /// <summary>
@@ -68,16 +40,9 @@ namespace Deepgram.Realtime
             return value switch
             {
                 ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Alaw => "alaw",
-                ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.AmrNb => "amr-nb",
-                ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.AmrWb => "amr-wb",
-                ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Flac => "flac",
-                ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.G729 => "g729",
                 ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Linear16 => "linear16",
                 ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Linear32 => "linear32",
                 ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Mulaw => "mulaw",
-                ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.OggOpus => "ogg-opus",
-                ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Opus => "opus",
-                ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Speex => "speex",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -89,16 +54,9 @@ namespace Deepgram.Realtime
             return value switch
             {
                 "alaw" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Alaw,
-                "amr-nb" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.AmrNb,
-                "amr-wb" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.AmrWb,
-                "flac" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Flac,
-                "g729" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.G729,
                 "linear16" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Linear16,
                 "linear32" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Linear32,
                 "mulaw" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Mulaw,
-                "ogg-opus" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.OggOpus,
-                "opus" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Opus,
-                "speex" => ChannelsAgentV1MessagesAgentV1SettingsAudioInputEncoding.Speex,
                 _ => null,
             };
         }

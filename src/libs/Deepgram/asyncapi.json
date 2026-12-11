@@ -2416,15 +2416,8 @@
         "enum": [
           "linear16",
           "linear32",
-          "flac",
           "alaw",
-          "mulaw",
-          "amr-nb",
-          "amr-wb",
-          "opus",
-          "ogg-opus",
-          "speex",
-          "g729"
+          "mulaw"
         ],
         "default": "linear16",
         "description": "Audio encoding format",
