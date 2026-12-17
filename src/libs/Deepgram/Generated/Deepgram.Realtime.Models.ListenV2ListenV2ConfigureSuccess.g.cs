@@ -48,7 +48,7 @@ namespace Deepgram.Realtime
         public required global::Deepgram.Realtime.ListenV2Keyterm Keyterms { get; set; }
 
         /// <summary>
-        /// The currently active language hints. Only applicable to the flux-general-multi model.
+        /// The currently active language hints. Only applicable to Flux Multilingual models.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("language_hints")]
         public global::System.Collections.Generic.IList<string>? LanguageHints { get; set; }
@@ -112,7 +112,7 @@ namespace Deepgram.Realtime
         /// Message type identifier
         /// </param>
         /// <param name="languageHints">
-        /// The currently active language hints. Only applicable to the flux-general-multi model.
+        /// The currently active language hints. Only applicable to Flux Multilingual models.
         /// </param>
         /// <param name="numerals">
         /// Whether numeral formatting is enabled for transcripts Flux STT sends after it processes the update.<br/>

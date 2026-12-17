@@ -32,6 +32,15 @@ namespace Deepgram.Realtime
         public required int SequenceId { get; set; }
 
         /// <summary>
+        /// The models serving this request. When you request a bare model name,<br/>
+        /// such as `flux-general-en`, this reports the exact versioned model<br/>
+        /// that served the stream. This field is omitted when no model<br/>
+        /// information is available.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("model_info")]
+        public global::System.Collections.Generic.IList<global::Deepgram.Realtime.ChannelsListenV2MessagesListenV2ConnectedModelInfoItems>? ModelInfo { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -51,17 +60,25 @@ namespace Deepgram.Realtime
         /// <param name="type">
         /// Message type identifier
         /// </param>
+        /// <param name="modelInfo">
+        /// The models serving this request. When you request a bare model name,<br/>
+        /// such as `flux-general-en`, this reports the exact versioned model<br/>
+        /// that served the stream. This field is omitted when no model<br/>
+        /// information is available.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public ListenV2ListenV2Connected(
             global::System.Guid requestId,
             int sequenceId,
-            global::Deepgram.Realtime.ChannelsListenV2MessagesListenV2ConnectedType type)
+            global::Deepgram.Realtime.ChannelsListenV2MessagesListenV2ConnectedType type,
+            global::System.Collections.Generic.IList<global::Deepgram.Realtime.ChannelsListenV2MessagesListenV2ConnectedModelInfoItems>? modelInfo)
         {
             this.Type = type;
             this.RequestId = requestId;
             this.SequenceId = sequenceId;
+            this.ModelInfo = modelInfo;
         }
 
         /// <summary>

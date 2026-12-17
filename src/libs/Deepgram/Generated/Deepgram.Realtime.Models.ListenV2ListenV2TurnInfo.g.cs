@@ -96,7 +96,7 @@ namespace Deepgram.Realtime
 
         /// <summary>
         /// Detected languages sorted by descending frequency in the<br/>
-        /// transcript. Only present when the flux-general-multi model<br/>
+        /// transcript. Only present when a Flux Multilingual model<br/>
         /// detects languages in the audio.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("languages")]
@@ -160,7 +160,7 @@ namespace Deepgram.Realtime
         /// </param>
         /// <param name="languages">
         /// Detected languages sorted by descending frequency in the<br/>
-        /// transcript. Only present when the flux-general-multi model<br/>
+        /// transcript. Only present when a Flux Multilingual model<br/>
         /// detects languages in the audio.
         /// </param>
         /// <param name="languagesHinted">

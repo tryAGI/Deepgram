@@ -5,10 +5,13 @@
 namespace Deepgram.Realtime
 {
     /// <summary>
-    /// Language hints constrain and prioritize language detection for the<br/>
-    /// flux-general-multi model. Pass multiple language_hint query parameters<br/>
+    /// Language hints constrain and prioritize language detection for Flux<br/>
+    /// Multilingual models. Pass multiple language_hint query parameters<br/>
     /// to specify multiple language codes. Empty values are rejected.<br/>
-    /// Only valid when model is flux-general-multi.
+    /// Only valid when model is `flux-general-multi`, `flux-general-multi-v1.0`,<br/>
+    /// or `flux-general-multi-v1.5`. Supported codes depend on the model<br/>
+    /// version: `flux-general-multi-v1.0` supports 10 languages and<br/>
+    /// `flux-general-multi-v1.5` supports 55.
     /// </summary>
     public readonly partial struct ListenV2LanguageHint : global::System.IEquatable<ListenV2LanguageHint>
     {

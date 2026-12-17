@@ -35,6 +35,7 @@ namespace Deepgram.Realtime.JsonConverters
             }
 
             var __score0 = 0;
+            if (__jsonProps.Contains("model_info")) __score0++;
             if (__jsonProps.Contains("request_id")) __score0++;
             if (__jsonProps.Contains("sequence_id")) __score0++;
             if (__jsonProps.Contains("type")) __score0++;

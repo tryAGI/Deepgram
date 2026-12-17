@@ -40,8 +40,9 @@ namespace Deepgram.Realtime
 
         /// <summary>
         /// Language hints to constrain and prioritize language detection.<br/>
-        /// Only valid when the model is flux-general-multi. If this field is not supplied,<br/>
-        /// the session will continue to use the currently configured value.
+        /// Only valid on Flux Multilingual models (`flux-general-multi` and its<br/>
+        /// versioned names). If this field is not supplied, the session will<br/>
+        /// continue to use the currently configured value.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("language_hints")]
         public global::System.Collections.Generic.IList<string>? LanguageHints { get; set; }
@@ -89,8 +90,9 @@ namespace Deepgram.Realtime
         /// </param>
         /// <param name="languageHints">
         /// Language hints to constrain and prioritize language detection.<br/>
-        /// Only valid when the model is flux-general-multi. If this field is not supplied,<br/>
-        /// the session will continue to use the currently configured value.
+        /// Only valid on Flux Multilingual models (`flux-general-multi` and its<br/>
+        /// versioned names). If this field is not supplied, the session will<br/>
+        /// continue to use the currently configured value.
         /// </param>
         /// <param name="numerals">
         /// Numerals converts numbers from written format to numerical format. Applies to transcripts Flux STT sends after it processes the update.<br/>
