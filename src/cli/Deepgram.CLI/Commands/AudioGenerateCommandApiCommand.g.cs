@@ -68,7 +68,7 @@ internal static partial class AudioGenerateCommandApiCommand
     private static Option<string> Text { get; } = new(
         name: @"--text")
     {
-        Description = @"The text content to be converted to speech",
+        Description = @"Text to convert to speech. The limit is 2,000 characters per REST request. Requests that exceed the limit return HTTP `413`. Split longer inputs at sentence boundaries into chunks of 2,000 characters or fewer and send each chunk in a separate request.",
         Required = true,
     };
 

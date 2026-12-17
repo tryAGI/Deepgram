@@ -1507,7 +1507,7 @@ namespace Deepgram
         /// Default Value: 1
         /// </param>
         /// <param name="text">
-        /// The text content to be converted to speech
+        /// Text to convert to speech. The limit is 2,000 characters per REST request. Requests that exceed the limit return HTTP `413`. Split longer inputs at sentence boundaries into chunks of 2,000 characters or fewer and send each chunk in a separate request.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

@@ -9,7 +9,7 @@ namespace Deepgram
     public sealed partial class SpeakV1Request
     {
         /// <summary>
-        /// The text content to be converted to speech
+        /// Text to convert to speech. The limit is 2,000 characters per REST request. Requests that exceed the limit return HTTP `413`. Split longer inputs at sentence boundaries into chunks of 2,000 characters or fewer and send each chunk in a separate request.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("text")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -25,7 +25,7 @@ namespace Deepgram
         /// Initializes a new instance of the <see cref="SpeakV1Request" /> class.
         /// </summary>
         /// <param name="text">
-        /// The text content to be converted to speech
+        /// Text to convert to speech. The limit is 2,000 characters per REST request. Requests that exceed the limit return HTTP `413`. Split longer inputs at sentence boundaries into chunks of 2,000 characters or fewer and send each chunk in a separate request.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
