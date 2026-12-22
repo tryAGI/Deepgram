@@ -73,7 +73,7 @@ internal static partial class AudioGenerate2CommandApiCommand
     private static Option<double?> Speed { get; } = new(
         name: @"--speed")
     {
-        Description = @"Speaking rate multiplier that adjusts the pace of generated speech while preserving natural prosody and voice quality. Accepted values run `0.5` to `1.5` in `0.05` increments. Not yet supported in all languages. When the text contains an inline pause marker, speed is capped at `1.15` (`PAUSE_SPEED_CAP_EXCEEDED` above that). A value other than `1.0` cannot be combined with inline pronunciation controls (`CONTROL_COMBINATION_INVALID`).",
+        Description = @"Speaking rate multiplier that adjusts the pace of generated speech while preserving natural prosody and voice quality. The accepted range depends on the model, within `0.5` to `1.5` in `0.05` increments; a value outside the model's range is rejected with an error that names that range. When the text contains an inline pause marker, speed is capped at `1.15` (`PAUSE_SPEED_CAP_EXCEEDED` above that). A value other than `1.0` cannot be combined with inline pronunciation controls (`CONTROL_COMBINATION_INVALID`).",
     };
 
     private static Option<global::Deepgram.V2SpeakPostParametersPriority?> Priority { get; } = new(
