@@ -1038,6 +1038,111 @@ namespace Deepgram
         /// Default Value: 1
         /// </param>
         /// <param name="request"></param>
+        /// <param name="destination">The buffer writer the response body is written to without materializing a byte array.</param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <returns>The number of bytes written to <paramref name="destination"/>.</returns>
+        /// <exception cref="global::Deepgram.ApiException"></exception>
+        public async global::System.Threading.Tasks.Task<long> GenerateWriteToAsync(
+
+            global::Deepgram.SpeakV1Request request,
+            global::System.Buffers.IBufferWriter<byte> destination,
+            string? callback = default,
+            global::Deepgram.V1SpeakPostParametersCallbackMethod? callbackMethod = default,
+            bool? mipOptOut = default,
+            global::Deepgram.V1SpeakPostParametersTag? tag = default,
+            global::Deepgram.V1SpeakPostParametersBitRate? bitRate = default,
+            global::Deepgram.V1SpeakPostParametersContainer? container = default,
+            global::Deepgram.V1SpeakPostParametersEncoding? encoding = default,
+            global::Deepgram.V1SpeakPostParametersModel? model = default,
+            global::Deepgram.V1SpeakPostParametersSampleRate? sampleRate = default,
+            double? speed = default,
+            global::Deepgram.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default)
+        {
+            destination = destination ?? throw new global::System.ArgumentNullException(nameof(destination));
+
+            using var __stream = await GenerateAsStreamAsync(
+
+                request: request,
+                callback: callback,
+                callbackMethod: callbackMethod,
+                mipOptOut: mipOptOut,
+                tag: tag,
+                bitRate: bitRate,
+                container: container,
+                encoding: encoding,
+                model: model,
+                sampleRate: sampleRate,
+                speed: speed,
+                requestOptions: requestOptions,
+                cancellationToken: cancellationToken
+            ).ConfigureAwait(false);
+
+            long __written = 0;
+            while (true)
+            {
+                var __memory = destination.GetMemory(8192);
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_0_OR_GREATER
+                var __read = await __stream.ReadAsync(__memory, cancellationToken).ConfigureAwait(false);
+#else
+                var __rented = global::System.Buffers.ArrayPool<byte>.Shared.Rent(__memory.Length);
+                int __read;
+                try
+                {
+                    __read = await __stream.ReadAsync(__rented, 0, __memory.Length, cancellationToken).ConfigureAwait(false);
+                    if (__read > 0)
+                    {
+                        new global::System.ReadOnlySpan<byte>(__rented, 0, __read).CopyTo(__memory.Span);
+                    }
+                }
+                finally
+                {
+                    global::System.Buffers.ArrayPool<byte>.Shared.Return(__rented);
+                }
+#endif
+                if (__read == 0)
+                {
+                    break;
+                }
+
+                destination.Advance(__read);
+                __written += __read;
+            }
+
+            return __written;
+        }
+        /// <summary>
+        /// Text to Speech transformation<br/>
+        /// Convert text into natural-sounding speech using Deepgram's TTS REST API
+        /// </summary>
+        /// <param name="callback"></param>
+        /// <param name="callbackMethod">
+        /// Default Value: POST
+        /// </param>
+        /// <param name="mipOptOut">
+        /// Default Value: false
+        /// </param>
+        /// <param name="tag"></param>
+        /// <param name="bitRate">
+        /// Default Value: 48000
+        /// </param>
+        /// <param name="container">
+        /// Default Value: wav
+        /// </param>
+        /// <param name="encoding">
+        /// Default Value: mp3
+        /// </param>
+        /// <param name="model">
+        /// Default Value: aura-asteria-en
+        /// </param>
+        /// <param name="sampleRate">
+        /// Default Value: 24000
+        /// </param>
+        /// <param name="speed">
+        /// Default Value: 1
+        /// </param>
+        /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Deepgram.ApiException"></exception>
